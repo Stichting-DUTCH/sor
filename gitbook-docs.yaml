@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: DUTCH SoR
+  structure:
+    - type: space
+      key: space-1
+      title: DUTCH SoR
+      path: untitled
+      default: true
+      content:
+        directory: ./
