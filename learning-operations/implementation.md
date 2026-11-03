@@ -1,0 +1,115 @@
+---
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
+# Implementation
+
+The implementation of new simulation modules at an Educator involves their systematic introduction, integration, and adoption across relevant educational processes. It encompasses the organisational and operational aspects of new technologies, including the transition from existing practices to new ways of working and learning.
+
+### **Vision on simulation-based learning**
+
+An Educator needs a clear vision and ambition for simulation-based learning, aligned with the organisation's strategic objectives, its curriculum, and its learning capacity challenges. The vision provides direction for implementation, change management and the long-term development of simulation-based learning within the organisation.
+
+{% hint style="success" %}
+An Educator **SHOULD** define and communicate a vision for simulation-based learning, including its objectives, target audiences and intended outcomes.
+
+An Educator **SHOULD** ensure that the vision is aligned with the organisation's strategic and educational priorities.
+
+A Vendor **MAY** provide expertise and advice to support the Educator in translating its vision into a feasible and scalable simulation-based learning programme.
+{% endhint %}
+
+### Implementation approach
+
+An Educator takes ownership of the implementation strategy and defines a structured approach for introducing and scaling simulation-based learning across the organisation. A Vendor supports this approach with implementation expertise, tools and guidance. The implementation should be phased, measurable and adaptable to organisational needs and priorities.
+
+{% hint style="success" %}
+An Educator **MUST** define an implementation plan, including priorities, scope, milestones, timelines, governance, and success criteria.
+
+An Educator **SHOULD** adopt a phased implementation approach, starting with pilots where appropriate, followed by evaluation and wider rollout.
+
+A Vendor **MUST** provide a structured implementation methodology, including activities, deliverables, dependencies and required resources.
+
+A Vendor **MUST** support the Educator throughout the implementation process and provide timely guidance on risks, dependencies and potential barriers.
+
+A Vendor **MAY** provide proven implementation practices and lessons learned from comparable implementations.
+{% endhint %}
+
+### Implementation capacity
+
+Successful implementation requires sufficient capacity, expertise and resources from both parties. Educator and Vendor ensure that the necessary people, skills and resources are available to support implementation.
+
+{% hint style="success" %}
+An Educator **MUST** appoint an implementation lead and establish clear governance, roles and responsibilities.
+
+An Educator **MUST** allocate sufficient internal resources and expertise to support implementation, including project management, technical support, and educational expertise.
+
+A Vendor **MUST** provide sufficient implementation capacity, including project management, technical expertise and access to relevant specialists.
+
+A Vendor **MUST** provide appropriate training, onboarding and knowledge transfer to enable the Educator to independently manage and operate the solution.
+
+Both parties **SHOULD** ensure continuity of key personnel throughout the implementation.
+{% endhint %}
+
+### Change management
+
+An Educator is responsible for organisational change management to ensure that simulation-based learning is accepted, adopted and embedded in day-to-day learning activities. The Vendor shall support the organisation in stimulating engagement, addressing adoption barriers and demonstrating the value of simulation-based learning.
+
+{% hint style="info" %}
+An Educator **MUST** establish a change management approach that supports the adoption of simulation-based learning.
+
+An Educator **SHOULD** identify and engage relevant stakeholders, including department managers, supervisors, workplace instructors, simulation trainers, and learners.
+
+An Educator **MAY** appoint simulation ambassadors or champions to promote adoption within departments and teams.
+
+A Vendor **MUST** provide appropriate communication and onboarding materials to support the introduction of simulation modules.
+{% endhint %}
+
+### Technical integration
+
+An Educator leads and manages all integration activities, ensuring that the simulation module of the Vendor are integrated into the digital ecosystem of the Educator. A Vendor ensures that its solution complies with the technical standards, specifications and interoperability requirements defined in the [digital ecosystem](../digital-ecosystem/) section of this SoR. A Vendor provides the necessary technical documentation, expertise and cooperation to support the Educator throughout the integration process.
+
+{% hint style="success" %}
+An Educator **MUST** lead, coordinate and manage all technical integration activities, including the involvement of internal IT teams and other relevant technology providers.
+
+An Educator **MUST** ensure that the necessary internal technical resources and expertise are available to execute and manage the integration.
+
+A Vendor **MUST** provide complete and up-to-date technical documentation, including API specifications, interface requirements, data models and relevant integration guidelines.
+
+A Vendor **MUST** provide timely technical expertise and cooperation to support the Educator and its designated integration partners.
+
+A Vendor **MUST** notify the Educator of any technical limitations, dependencies or deviations from the specified requirements that may affect integration.
+
+A Vendor **MUST** support technical testing, validation and troubleshooting in collaboration with the Educator and its integration partners.
+{% endhint %}
+
+### Contract management
+
+The contractual agreement and this SoR establishes a clear framework for cooperation, responsibilities, deliverables and performance expectations throughout implementation and subsequent operation. Contract management shall support transparency, accountability, flexibility and continuity of the partnership.
+
+{% hint style="success" %}
+An Educator **MUST** appoint a contract owner responsible for monitoring contractual performance and managing the relationship with the Vendor.
+
+Both parties **MUST** establish a governance and review structure to monitor progress, address issues, identify opportunities for improvement, and manage changes.
+{% endhint %}
+
+
+
