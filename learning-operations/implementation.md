@@ -60,7 +60,7 @@ Successful implementation requires sufficient capacity, expertise and resources 
 {% hint style="success" %}
 An Educator **MUST** appoint an implementation lead and establish clear governance, roles and responsibilities.
 
-An Educator **MUST** allocate sufficient internal resources and expertise to support implementation, including project management, technical support, and educational expertise.
+An Educator **MUST** allocate sufficient internal resources (and protected time) and expertise to support implementation, including project management, technical support, and educational expertise.
 
 A Vendor **MUST** provide sufficient implementation capacity, including project management, technical expertise and access to relevant specialists.
 
@@ -111,5 +111,18 @@ An Educator **MUST** appoint a contract owner responsible for monitoring contrac
 Both parties **MUST** establish a governance and review structure to monitor progress, address issues, identify opportunities for improvement, and manage changes.
 {% endhint %}
 
+The Educator and Vendor shall establish clear exit arrangements to ensure an orderly and secure termination of the agreement, safeguarding data ownership, content portability and technical independence.
 
+{% hint style="success" %}
+An Educator **MUST** define exit requirements, including responsibilities, timelines, data retention needs and technical decommissioning activities.
 
+An Educator **MUST** ensure that technical integrations, interfaces and access rights are appropriately decommissioned following termination.
+
+An Educator **MUST** verify that all agreed data, content and documentation have been successfully transferred or retrieved before confirming completion of the exit process.
+
+A Vendor **MUST** ensure that the Educator can retrieve and export all relevant data, including learner records and assessment results.
+
+A Vendor **MUST** cooperate with the Educator to facilitate the transition, including data transfer, migration support and disconnection of technical integrations and interfaces.
+
+Both parties **MUST** agree on exit procedures, associated costs and responsibilities as part of the contractual agreement.
+{% endhint %}
