@@ -58,10 +58,27 @@ A Vendor **SHOULD** describe in the guide for the Simulation trainer the informa
 
 ### Simulation tasks
 
-The complexity level describes the care situation of a simulation task, based on the complexity factors. It is independent of the Learner: a complex task can be difficult for a beginner and easy for an expert. The scaffolding level describes the support within a simulation task. Neither is a level of supervision of an EPA, and performing a simulation task at any complexity level or scaffolding level is not an entrustment decision. A whole-task practice can be more complex than the EPA it prepares for.
+The complexity level describes the care situation of a simulation task, based on the complexity factors. It is independent of the Learner: a complex task can be difficult for a beginner and easy for an expert. The scaffolding level describes the support within a simulation task (see [Scaffolding](simulation-module-design.md#scaffolding)). Neither the complexity level nor the scaffolding level is a level of supervision of an EPA, and performing a simulation task at any complexity level or scaffolding level is not an entrustment decision. A whole-task practice can be more complex than the EPA it prepares for.
 
 {% hint style="success" %}
 A Vendor **MUST** record the time a Learner takes to complete each whole-task practice and each part-task practice that has a time standard, in a desktop or XR simulation module.
+{% endhint %}
+
+### Scaffolding
+
+The scaffolding level describes the support the Learner receives within a simulation task. The scale has four levels:
+
+* Guided: the simulation task is demonstrated or led step by step.
+* Supported: procedural information and hints are available throughout.
+* Cued: cues are given only when the Learner deviates from the intended course.
+* Unsupported: no cues; the Learner receives intrinsic feedback only.
+
+The scale runs parallel to, but is not equal to, the levels of supervision of an EPA. It describes the support to the Learner, not who is present, and performing a simulation task at any scaffolding level is not an entrustment decision. The support is reduced as the Learner progresses. The Educator determines the scaffolding level at which Learners perform each simulation task. How cues are presented is addressed in User experience (see [Tutorials and cues](../user-experience-ux/tutorials-and-cues.md)).
+
+{% hint style="success" %}
+A Vendor **SHOULD** enable the Simulation trainer to set the scaffolding level of a simulation task per Learner.
+
+A Vendor **SHOULD** provide cues in line with the scaffolding level of the simulation task.
 {% endhint %}
 
 ### Scenario
@@ -84,8 +101,6 @@ The Educator determines the sequence of simulation-based learning activities. A 
 A Vendor **SHOULD NOT** restrict access to a simulation task based on the completion of other simulation tasks, unless the Educator sets this restriction in the simulation module.
 
 A Vendor **SHOULD** enable the Learner to choose the next simulation task, unless the Educator restricts this choice in the simulation module.
-
-A Vendor **SHOULD** enable the Simulation trainer to set the scaffolding level of a simulation task per Learner.
 {% endhint %}
 
 ### Connection with the workplace
@@ -128,4 +143,12 @@ A Vendor **SHOULD** present information that belongs together close together, in
 A Vendor **SHOULD** use signalling to direct the attention of the Learner to task-relevant elements, in line with the scaffolding level of the simulation task.
 
 A Vendor **SHOULD** divide complex simulation tasks into segments.
+{% endhint %}
+
+### Version and quality
+
+Simulation modules change over time, for example when professional guidelines are updated or when the way of scoring is adjusted. A new version can affect the alignment with the curriculum and the comparability of learning results over time. Review by content experts and pilot testing with the target group before use are indications of the quality of a simulation module.
+
+{% hint style="success" %}
+A Vendor **MUST** inform the Educator of each new version of a simulation module and of the changes in its content.
 {% endhint %}

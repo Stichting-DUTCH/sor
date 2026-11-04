@@ -64,7 +64,7 @@ The purpose of cues is to help the Learner understand the next steps they must t
 {% hint style="info" %}
 NOTE: Scaffolding
 
-The scaffolding levels and the related requirements are described as part of [simulation module design](../curriculum/simulation-module-design.md#prebriefing-feedback-and-debriefing). Cues in a simulation module support the scaffolding level of the simulation task.
+The scaffolding levels and the related requirements are described as part of simulation module design (see [Scaffolding](../curriculum/simulation-module-design.md#scaffolding)). Cues in a simulation module support the scaffolding level of the simulation task.
 {% endhint %}
 
 {% hint style="success" %}
