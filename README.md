@@ -31,7 +31,7 @@ This documentation describes the Statement of Requirements (SoR) for integrating
 
 ### Purpose of this documentation
 
-The SoR enables Educators to procure simulation modules from Vendors by providing a common, reusable set of requirements that can serve as the substantive basis throughout the procurement process, from RFI to RFP.
+The SoR enables Educators to procure simulation modules from Vendors by providing a common, reusable set of requirements that can serve as the substantive basis throughout the procurement process, from Request for Information (RFI) to Request for Proposal (RFP).
 
 The requirements as described in this SoR, enable Educators to seamlessly integrate and apply a diverse, high-quality, and flexible range of simulation modules into the curricula of accredited healthcare education programmes.
 
