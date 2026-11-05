@@ -23,7 +23,7 @@ layout:
 
 # Learning operations
 
-This section describes the organisational and facility requirements for delivering simulation-based learning activities as an Educator to learners. This section includes the following topics:
+This section describes the organisational and facility requirements for an Educator to deliver simulation-based learning activities as an Educator to Learners. This section includes the following topics:
 
 * [Implementation](implementation.md)
 * [Qualified employees](qualified-employees.md)

@@ -32,14 +32,12 @@ To resolve any technical issues that may arise during simulation-based learning,
 {% hint style="success" %}
 An Educator **MUST** ensure Technical support officers are available to provide and maintain the technical infrastructure for simulation-based learning experiences.
 
-An Educator **MUST** maintain all devices and ensure all XR simulation modules (APK packages) are installed and updated.
-
 A Vendor **MUST** provide support when problems arise within the simulation modules.
 {% endhint %}
 
 ### Educational support
 
-Simulation trainers and Course designers need support to use simulation modules effectively in their education, for example in selecting suitable simulation tasks, setting the scaffolding level for individual Learners, and using learning results in feedback, debriefing and assessment. The Vendor provides a manual for Simulation trainers (see [Curriculum](../curriculum/simulation-module-design.md#prebriefing-feedback-and-debriefing)); the Educator organises educational support within its own organisation.
+Simulation trainers and Course designers need support to use simulation modules effectively in their education, for example in selecting suitable simulation tasks, setting the scaffolding level for individual Learners, and using learning results in feedback, debriefing and assessment. The Vendor provides a guide for Simulation trainers (see [Simulation module and Script](../curriculum/simulation-module-design.md#simulation-module-and-script)); the Educator organises educational support within its own organisation.
 
 {% hint style="success" %}
 An Educator **SHOULD** designate a contact person for educational support on simulation-based learning, such as an educational advisor or simulation coordinator.

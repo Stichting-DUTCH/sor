@@ -40,7 +40,7 @@ An Editor from the Vendor is responsible for the process of registering and upda
 {% hint style="warning" icon="star" %}
 **EXAMPLE: Thin Common Cartridge editor**
 
-For Vendors offering a limited amount of simulation modules a simple XML file editor suffices. The Thin Common Cartridge file is a XML file.
+For Vendors offering a limited number of simulation modules a simple XML file editor suffices. The Thin Common Cartridge file is an XML file.
 {% endhint %}
 
 {% hint style="success" %}
@@ -54,7 +54,7 @@ A Vendor **SHOULD** include all simulation tasks as [Learning Tools Interoperabi
 {% hint style="warning" icon="star" %}
 **EXAMPLE: Thin Common Cartridge validator**
 
-1EdTech offers a [Thin CC validator](https://www.1edtech.org/standards/cc) in its members section to verify if a XML file adheres to the standard.
+1EdTech offers a [Thin CC validator](https://www.1edtech.org/standards/cc) in its members section to verify if an XML file adheres to the standard.
 {% endhint %}
 
 ### Import simulation module metadata

@@ -25,7 +25,7 @@ layout:
 
 Future-ready healthcare starts with a different approach to training. DUTCH brings together healthcare organisations, education providers and technology companies to train healthcare professionals differently, without placing further pressure on the clinical workplace.
 
-By transforming part of workplace learning into high-quality simulation-based education, training can become more flexible, safer and less dependent on day-to-day clinical practice. This approach combines physical simulation in realistic training environments; virtual simulation, including virtual and augmented reality; and digital learning resources, such as e-learning and educational games.
+DUTCH aims to replace part of workplace learning with high-quality simulation-based education. This can make training more flexible, safer and less dependent on day-to-day clinical practice. This approach combines physical simulation in realistic training environments; virtual simulation, including virtual and augmented reality; and digital learning resources, such as e-learning and educational games.
 
 Learners and professionals can practise more often and more systematically, and make mistakes in a safe environment. As simulation-based education proves itself in practice, it can ease the supervision burden and expand training capacity. Its effects are being researched, and those insights inform the approach step by step.
 

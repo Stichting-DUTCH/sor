@@ -23,6 +23,8 @@ layout:
 
 # Work in progress
 
+We are continuously updating the SoR based on insights gathered from interactions with and reviews of Educators and Vendors engaging in the DUTCH programme.
+
 This page shows the major design challenges we are facing in creating the Statement of Requirement:
 
 1. [Competency semantics](work-in-progress.md#challenge-1-competency-semantics)
@@ -31,7 +33,7 @@ This page shows the major design challenges we are facing in creating the Statem
 4. [XR device handover](work-in-progress.md#challenge-4-xr-device-handover)
 5. [Key success factors learning operations](work-in-progress.md#challenge-5-key-success-factors-learning-operations)
 
-In addition to these major challenges we are continuously updating the SoR based on insights gathered from interactions with and reviews of Educators and Vendors engaging in the DUTCH programme.
+In addition to these major challenges, we continue to enhance the documentation and refine the requirements.
 
 ### Challenge 1: Competency semantics
 

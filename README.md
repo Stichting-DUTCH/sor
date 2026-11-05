@@ -27,7 +27,7 @@ This documentation describes the Statement of Requirements (SoR) for integrating
 
 ### About DUTCH
 
-[DUTCH](dutch-foundation.md) connects healthcare organisations, education providers and technology companies around simulation-based learning for OR nurses and assistants, anaesthesia nurses and assistants, and diagnostic radiographers. By moving part of workplace learning to high-quality simulation-based learning that is connected to learning in the workplace, training can become more flexible, safer and less dependent on day-to-day clinical practice. This combines physical simulation in realistic training environments, virtual simulation including virtual and augmented reality, and digital learning resources such as e-learning and educational games. Learners and professionals can practise more often and more systematically, so that they enter clinical practice better prepared.
+[DUTCH](dutch-foundation.md) connects healthcare organisations, education providers and technology companies around simulation-based learning for OR nurses / OR assistants (OA), anaesthesia nurses / anaesthesia assistants (AM) and diagnostic radiographers (RDL). DUTCH aims to replace part of workplace learning with high-quality simulation-based learning, linked to learning in the workplace. This can make training more flexible, safer and less dependent on day-to-day clinical practice. This combines physical simulation in realistic training environments, virtual simulation including virtual and augmented reality, and digital learning resources such as e-learning and educational games. Learners and professionals can practise more often and more systematically, so that they can enter clinical practice better prepared.
 
 ### Purpose of this documentation
 
@@ -44,19 +44,23 @@ The requirements establish a common, mutually agreed framework of responsibiliti
 
 ### Table of contents
 
-This SoR consists of the following sections:
+The following sections of the SoR include requirements for Vendors or Educators:
 
-* [**Guiding principles**](guiding-principles.md) establish the guiding principles for defining, updating, and governing the requirements in this SoR, providing a shared foundation for balancing and addressing the interests and concerns of Educators and Vendors.
-* [**Use cases**](use-cases.md) detail how an Educator applies simulation-based learning in their programmes, learning operations, and learning experiences. The SoR is intended to support these use cases.
-* [**Curriculum**](curriculum/) describes the requirements for integrating simulation-based learning into Educators' accredited programmes for health educations: course design, learning activity design, simulation module design, learning analytics, and assessement.
+* [**Curriculum**](curriculum/) describes the requirements for integrating simulation-based learning into the accredited programmes of Educators. The requirements follow the principle of constructive alignment: a simulation module adds most value when it is aligned with the learning objectives, the assessment and the other learning activities of a course, in education and in the workplace.
 * [**Learning operations**](learning-operations/) describes the organisational and facility requirements for delivering simulation-based learning activities as an Educator to Learners.
 * [**User experience (UX)**](user-experience-ux/) describes the requirements for simulation modules to ensure that users can use them efficiently, intuitively, and securely.
 * [**Digital ecosystem**](digital-ecosystem/) describes the requirements for integrating and connecting simulation modules within Educators' application landscapes.
+
+The following sections are appendices:
+
+* [**Use cases**](use-cases.md) detail how an Educator applies simulation-based learning in their programmes, learning operations, and learning experiences. The SoR is intended to support these use cases.
+* [**Guiding principles**](guiding-principles.md) establish the guiding principles for defining, updating, and governing the requirements in this SoR, providing a shared foundation for balancing and addressing the interests and concerns of Educators and Vendors.
 * [**Glossary**](glossary.md) defines all terms used within the SoR.
 * [**Contribution**](contribution.md) describes the guidelines for contributing and the processes of change and release management.
 * [**Code of conduct**](code-of-conduct.md) specifies collaboration rules and expectations from all persons actively contributing to the SoR.
 * [**Contributors**](contributors.md) acknowledges the individuals and organisations who have contributed to the development, review, and maintenance of this SoR.
-* [**Release notes**](release-notes.md) provides an overview of the release history of the SoR, highlighting the changes, updates, and improvements introduced in each version
+* [**Work in progress**](work-in-progress.md) lists the major design challenges we are facing in creating the Statement of Requirement.
+* [**Release notes**](release-notes.md) provides an overview of the release history of the SoR, highlighting the changes, updates, and improvements introduced in each version.
 * [**License**](license.md) defines how you can use, modify, and distribute this SoR.
 * [**DUTCH Foundation**](dutch-foundation.md) gives background information about the DUTCH foundation.
 

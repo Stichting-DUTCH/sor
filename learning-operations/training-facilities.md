@@ -118,7 +118,7 @@ The following guidelines are based on a track record in setting up network conne
   * Channel width statically configured to 80 MHz (or ideally 160 MHz), for optimal performance.
   * Airtime Fairness (ATF) enabled, to prevent XR headsets from being slowed down by other devices on the network, including older headsets.
   * Multicast IGMP Snooping enabled and limited to VR wifi and ethernet.
-  * WiFi Multimedia enabled, to support QoS-based prioritization of latency-senstive XR traffic.
+  * WiFi Multimedia enabled, to support QoS-based prioritization of latency-sensitive XR traffic.
   * QoS Profile set to Platinum (Voice).
   * Marking of VR streaming traffic with DSCP EF (Expedited Forwarding) or CS4 (Class Selector 4 – Video).
   * Application Visibility and Control (AVC) applied, to identify and prioritize VR-specific protocols, such as Oculus/Meta Air Link.
@@ -133,9 +133,9 @@ XR simulation modules require a dedicated XR device.&#x20;
 {% hint style="success" %}
 An Educator **MUST** provide dedicated and clean XR devices.
 
-An Educator **MUST** install all XR simulation modules and its required updates on XR devices.
+An Educator **MUST** install all XR simulation modules and their required updates on XR devices.
 
-An Educator **SHOULD** manage XR devices with a XR Device Management solution for XR devices.
+An Educator **SHOULD** manage XR devices with an XR Device Management solution for XR devices.
 {% endhint %}
 
 {% hint style="warning" icon="star" %}
@@ -150,7 +150,7 @@ XR devices are used by multiple Learners. To enhance hygiene, an Educator could:
 {% hint style="warning" icon="star" %}
 **EXAMPLE: Technical requirements for XR devices**
 
-In selecting XR devices, Educator should consider the following options:
+In selecting XR devices, an Educator should consider the following options:
 
 * Support for WiFi 7&#x20;
 * Ability to preserve the user's position and orientation when a simulation is paused and resumed after a break.
@@ -164,8 +164,8 @@ An Educator **MUST** provide a dedicated computer that is not used for any other
 An Educator **MUST** provide a dedicated computer capable of running the simulation at 72 Hz or 90 Hz, depending on the XR device, without frame drops.
 {% endhint %}
 
-Physical and AR simulation-based learning experiences may require a manakin or part-task trainer.
+Physical and AR simulation-based learning experiences may require a manikin or part-task trainer.
 
 {% hint style="success" %}
-An Educator **MUST** provide the manakins or part-task trainers that the simulation-based learning activity requires.
+An Educator **MUST** provide the manikins or part-task trainers that the simulation-based learning activity requires.
 {% endhint %}

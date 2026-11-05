@@ -1,9 +1,6 @@
 # Table of contents
 
 * [Introduction](README.md)
-* [Work in progress](work-in-progress.md)
-* [Guiding principles](guiding-principles.md)
-* [Use cases](use-cases.md)
 * [Curriculum](curriculum/README.md)
   * [Conceptual model](curriculum/conceptual-model.md)
   * [Curriculum alignment](curriculum/curriculum-alignment.md)
@@ -26,10 +23,13 @@
   * [Experience API (xAPI)](digital-ecosystem/experience-api-xapi.md)
   * [XR device handover](digital-ecosystem/xr-device-handover.md)
   * [Simulation-based learning experience flow](digital-ecosystem/simulation-based-learning-experience-flow.md)
+* [Use cases](use-cases.md)
+* [Guiding principles](guiding-principles.md)
 * [Glossary](glossary.md)
 * [Contribution](contribution.md)
 * [Code of conduct](code-of-conduct.md)
 * [Contributors](contributors.md)
+* [Work in progress](work-in-progress.md)
 * [Release notes](release-notes.md)
 * [License](license.md)
 * [DUTCH Foundation](dutch-foundation.md)

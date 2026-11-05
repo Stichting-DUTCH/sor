@@ -23,7 +23,17 @@ layout:
 
 # Implementation
 
-The implementation of new simulation modules at an Educator involves their systematic introduction, integration, and adoption across relevant educational processes. It encompasses the organisational and operational aspects of new technologies, including the transition from existing practices to new ways of working and learning.
+The implementation of new simulation modules at an Educator involves systematic introduction, integration, and adoption across relevant educational and operational processes. It encompasses the organisational and operational aspects of new technologies, including the transition from existing practices to new ways of working and learning.
+
+{% hint style="warning" icon="star" %}
+**EXAMPLE: SIMREADY**
+
+SIMREADY is a practical readiness tool that translates the broad requirements of the Statement of Requirements into a local implementation assessment.&#x20;
+
+Rather than prescribing one implementation model or fixed thresholds, SIMREADY helps healthcare organisations determine whether the required conditions are in place for their specific use case. It assesses areas such as implementation ownership, available capacity and protected time, qualified roles, support, technical integration, continuity and, where applicable, immersive simulation safety.
+
+The tool identifies gaps, suggests practical next steps and provides examples of how readiness can be demonstrated locally. SIMREADY therefore complements the SoR: the SoR defines what needs to be addressed, while SIMREADY supports organisations in determining how ready they are to implement it in practice.
+{% endhint %}
 
 ### **Vision on simulation-based learning**
 
@@ -43,6 +53,8 @@ An Educator takes ownership of the implementation strategy and defines a structu
 
 {% hint style="success" %}
 An Educator **MUST** define an implementation plan, including priorities, scope, milestones, timelines, governance, and success criteria.
+
+An Educator **SHOULD** include in the implementation plan the alignment of simulation-based learning activities with its curriculum (see [Curriculum alignment](../curriculum/curriculum-alignment.md)) and the qualification of Simulation trainers (see Qualified employees).
 
 An Educator **SHOULD** adopt a phased implementation approach, starting with pilots where appropriate, followed by evaluation and wider rollout.
 
@@ -71,12 +83,12 @@ Both parties **SHOULD** ensure continuity of key personnel throughout the implem
 
 ### Change management
 
-An Educator is responsible for organisational change management to ensure that simulation-based learning is accepted, adopted and embedded in day-to-day learning activities. The Vendor shall support the organisation in stimulating engagement, addressing adoption barriers and demonstrating the value of simulation-based learning.
+An Educator is responsible for organisational change management to ensure that simulation-based learning is accepted, adopted and embedded in day-to-day learning activities. The Vendor supports the organisation in stimulating engagement, addressing adoption barriers and demonstrating the value of simulation-based learning.
 
-{% hint style="info" %}
+{% hint style="success" %}
 An Educator **MUST** establish a change management approach that supports the adoption of simulation-based learning.
 
-An Educator **SHOULD** identify and engage relevant stakeholders, including department managers, supervisors, workplace instructors, simulation trainers, and learners.
+An Educator **SHOULD** identify and engage relevant stakeholders, including department managers, Supervisors, Workplace instructors, Simulation trainers, Learning process coordinators, and Learners.
 
 An Educator **MAY** appoint simulation ambassadors or champions to promote adoption within departments and teams.
 
@@ -85,7 +97,7 @@ A Vendor **MUST** provide appropriate communication and onboarding materials to 
 
 ### Technical integration
 
-An Educator leads and manages all integration activities, ensuring that the simulation module of the Vendor are integrated into the digital ecosystem of the Educator. A Vendor ensures that its solution complies with the technical standards, specifications and interoperability requirements defined in the [digital ecosystem](../digital-ecosystem/) section of this SoR. A Vendor provides the necessary technical documentation, expertise and cooperation to support the Educator throughout the integration process.
+An Educator leads and manages all integration activities, ensuring that the simulation modules of the Vendor are integrated into the digital ecosystem of the Educator. A Vendor ensures that its solution complies with the technical standards, specifications and interoperability requirements defined in the [digital ecosystem](../digital-ecosystem/) section of this SoR. A Vendor provides the necessary technical documentation, expertise and cooperation to support the Educator throughout the integration process.
 
 {% hint style="success" %}
 An Educator **MUST** lead, coordinate and manage all technical integration activities, including the involvement of internal IT teams and other relevant technology providers.
@@ -103,7 +115,7 @@ A Vendor **MUST** support technical testing, validation and troubleshooting in c
 
 ### Contract management
 
-The contractual agreement and this SoR establishes a clear framework for cooperation, responsibilities, deliverables and performance expectations throughout implementation and subsequent operation. Contract management shall support transparency, accountability, flexibility and continuity of the partnership.
+The contractual agreement and this SoR establish a clear framework for cooperation, responsibilities, deliverables and performance expectations throughout implementation and subsequent operation. Contract management supports transparency, accountability, flexibility and continuity of the partnership.
 
 {% hint style="success" %}
 An Educator **MUST** appoint a contract owner responsible for monitoring contractual performance and managing the relationship with the Vendor.
@@ -111,7 +123,7 @@ An Educator **MUST** appoint a contract owner responsible for monitoring contrac
 Both parties **MUST** establish a governance and review structure to monitor progress, address issues, identify opportunities for improvement, and manage changes.
 {% endhint %}
 
-The Educator and Vendor shall establish clear exit arrangements to ensure an orderly and secure termination of the agreement, safeguarding data ownership, content portability and technical independence.
+The Educator and Vendor establish clear exit arrangements to ensure an orderly and secure termination of the agreement, safeguarding data ownership, content portability and technical independence.
 
 {% hint style="success" %}
 An Educator **MUST** define exit requirements, including responsibilities, timelines, data retention needs and technical decommissioning activities.
@@ -120,7 +132,7 @@ An Educator **MUST** ensure that technical integrations, interfaces and access r
 
 An Educator **MUST** verify that all agreed data, content and documentation have been successfully transferred or retrieved before confirming completion of the exit process.
 
-A Vendor **MUST** ensure that the Educator can retrieve and export all relevant data, including learner records and assessment results.
+A Vendor **MUST** ensure that the Educator can retrieve and export all relevant data, including learning records and learning results.
 
 A Vendor **MUST** cooperate with the Educator to facilitate the transition, including data transfer, migration support and disconnection of technical integrations and interfaces.
 
