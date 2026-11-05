@@ -23,7 +23,7 @@ layout:
 
 # XR device handover
 
-The [conceptual design](conceptual-design.md) includes a 'DUTCH custom standard' enabling a Learner to transfer a session from a webbrowser to the XR simulation module on an XR device. This standard is required as XR simulation modules run on the XR device and the LTI launch of a simulation module is initiated from a different device (e.g laptop, tablet, or phone).
+The [conceptual design](conceptual-design.md) includes a 'DUTCH custom standard' enabling a Learner to transfer a session from a web browser to the XR simulation module on an XR device. This standard is required as XR simulation modules run on the XR device and the LTI launch of a simulation module is initiated from a different device (e.g. laptop, tablet, or phone).
 
 {% include "../.gitbook/includes/wip-xr-device-handoverthe-....md" %}
 
@@ -37,19 +37,19 @@ The diagram below shows how the XR device handover could be implemented by Vendo
 
 The XR device handover is an action performed by the Learner after launching the simulation module in the LMS and before Learning in the XR simulation module. In the diagram this process is shown as _Start XR simulation module and initiate session_.
 
-To serve the handover of the session from the device where the simulation was launched to the XR simulation module on the XR device, the Simulation module Controller has a XR Launcher application service. This service offers two interfaces: The XR Launcher UI and the XR Launcher API. The XR Launcher UI interacts with the Learner. The XR Launcher API is available to the XR simulation module on the XR device.
+To serve the handover of the session from the device where the simulation was launched to the XR simulation module on the XR device, the Simulation module Controller has an XR Launcher application service. This service offers two interfaces: The XR Launcher UI and the XR Launcher API. The XR Launcher UI interacts with the Learner. The XR Launcher API is available to the XR simulation module on the XR device.
 
-The Access handler of the Simulation module Controller does not redirect a Learner to a webbased simulation module after validating a launch request. Instead the Simulation module Controller shows the user the XR Launcher UI presenting a QR code. This QR code contains information for the XR simulation module on the XR device to access the XR Launcher API and retrieve the session details of the Learner for the simulation module or simulation task.
+The Access handler of the Simulation module Controller does not redirect a Learner to a web-based simulation module after validating a launch request. Instead the Simulation module Controller shows the user the XR Launcher UI presenting a QR code. This QR code contains information for the XR simulation module on the XR device to access the XR Launcher API and retrieve the session details of the Learner for the simulation module or simulation task.
 
-The XR simulation module in the diagram is served in this XR device handover protocol by the XR simulation module Plugin. This plugin has a Session Manager service that manages the handover of a session from the Simulaton module Controller to the XR simulation module. This service has two interfaces: Session Manager UI and XR Launcher Client. The Session Manager UI allows a Learner to scan the QR code. The XR Launcher Client allows the Session Manager to interact with the XR Launcher API from the Simulation Module Controller.
+The XR simulation module in the diagram is served in this XR device handover protocol by the XR simulation module Plugin. This plugin has a Session Manager service that manages the handover of a session from the Simulation module Controller to the XR simulation module. This service has two interfaces: Session Manager UI and XR Launcher Client. The Session Manager UI allows a Learner to scan the QR code. The XR Launcher Client allows the Session Manager to interact with the XR Launcher API from the Simulation Module Controller.
 
 {% hint style="success" %}
-A Vendor **MUST** offer a XR device handover protocol to launch and initialise XR simulation tools.
+A Vendor **MUST** offer an XR device handover protocol to launch and initialise XR simulation modules.
 {% endhint %}
 
 ### XR device handoff interaction flow
 
-The diagram below shows an example sequence diagram in which a Learner handovers a session from the Simulation module Controller to the XR simulation device on the XR device.
+The diagram below shows an example sequence diagram in which a Learner hands over a session from the Simulation module Controller to the XR simulation module on the XR device.
 
 ```mermaid
 sequenceDiagram
@@ -98,15 +98,15 @@ sequenceDiagram
 The steps in this sequence diagram are:
 
 * A Learner launches the simulation module using LTI Launch from the LMS (steps 1-2).
-* Instead of redirecting a Learner into a webbased simulation module, the Simulation module Controller redirects the Learner to the XR Launcher UI and generates a QR code (step 3 and 4).
-* THe Learner sees the QR code and first starts up the XR simulation module on the XR device. (step 5).
+* Instead of redirecting a Learner into a web-based simulation module, the Simulation module Controller redirects the Learner to the XR Launcher UI and generates a QR code (step 3 and 4).
+* The Learner sees the QR code and first starts up the XR simulation module on the XR device. (step 5).
 * The Learner scans the QR code with the XR device and the XR simulation module Plugin processes the QR code and retrieves launch details from the Simulation module Controller (steps 6-10).
 
 {% hint style="info" %}
 **OPTION: Use 'number used once' (nonce) to increase level of assurance**
 
-To increase the level of assurance of the authentication of the Learner, a number used once (nonce) can optionally be used during this process. The nonce is generated by the XR simulation module Plugin and entered in the XR Launcher UI. The Simulation module Controller binds the session data to this nonce. The XR simulation module Plugin is only allowed to retrieve the sesson data with this nonce (steps 11-18).
+To increase the level of assurance of the authentication of the Learner, a number used once (nonce) can optionally be used during this process. The nonce is generated by the XR simulation module Plugin and entered in the XR Launcher UI. The Simulation module Controller binds the session data to this nonce. The XR simulation module Plugin is only allowed to retrieve the session data with this nonce (steps 11-18).
 {% endhint %}
 
 * The XR simulation module Plugin retrieves the session data from the Simulation module Controller (steps 17-20).
-* After retrieving the session details, the XR simulation module Plugin can intialise the simulation module or simulation tassk for the Learner.
+* After retrieving the session details, the XR simulation module Plugin can initialise the simulation module or simulation task for the Learner.

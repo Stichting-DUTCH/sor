@@ -7,7 +7,7 @@ title: 'WIP: Analytics endpoint ser...'
 
 _Solution 1: Extension: Analytics endpoint claim in each Launch request_
 
-The draft [Caliper Analytics Connector Service](https://standards.1edtech.org/lti/specifications/services/caliper_connector/lti-spec-caliper) realised the same functionality integrating LTI and CALIPER (the analytics standard from 1Edtech). It specifies an `caliper-endpoint-services` claim to send all relevant details about the Caliper Connector Service an Educator offers.
+The draft [Caliper Analytics Connector Service](https://standards.1edtech.org/lti/specifications/services/caliper_connector/lti-spec-caliper) realised the same functionality integrating LTI and CALIPER (the analytics standard from 1EdTech). It specifies a `caliper-endpoint-services` claim to send all relevant details about the Caliper Connector Service an Educator offers.
 
 We propose to use the same specification to communicate details about the xAPI Connector Service from the LRS of the Educator to the Vendor. A Vendor needs to know the following to elements:
 

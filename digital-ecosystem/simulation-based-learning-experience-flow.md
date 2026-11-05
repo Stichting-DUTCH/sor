@@ -23,16 +23,16 @@ layout:
 
 # Simulation-based learning experience flow
 
-In this section, [UC4. Accessing and using simulation modules](../use-cases.md#uc4.-accessing-and-using-simulation-learning-tools) is further detailed into an interaction flow.&#x20;
+In this section, [UC4. Access and use simulation modules](../use-cases.md#uc4.-accessing-and-using-simulation-learning-tools) is further detailed into an interaction flow.&#x20;
 
 The prerequisites for this flow are:
 
 * The Simulation module is registered and deployed in the LMS
 * The LMS is registered at the Simulation module Controller of the Vendor.
-* The LMS is able to launch the Simulaton module via a LTI Launch.
+* The LMS is able to launch the Simulation module via an LTI Launch.
 * The Simulation module Controller is technically connected to the LRS.
 
-The diagram below shows a sequence diagram in which all steps within the flow are shown. The flow also consits of optional and alternative steps.
+The diagram below shows a sequence diagram in which all steps within the flow are shown. The flow also consists of optional and alternative steps.
 
 ```mermaid
 sequenceDiagram
@@ -108,16 +108,16 @@ sequenceDiagram
 The sequence diagram above specifies the flow and consists of the following steps:
 
 * A Learner browses all (planned) learning activities, selects a learning activity and launches the simulation module from the LMS (steps 1-3).
-* The LMS sends a LTI Launch request (see [LTI](learning-tools-interoperability-lti.md#launch-simulation-modules-or-simulation-tasks)) to the Simulation module Controller of the Vendor (steps 4 and 5).
-* The Simulaton module Controller receives the LTI launch request, inspects the Launch details and validates the registration of the LMS.
+* The LMS sends an LTI Launch request (see [LTI](learning-tools-interoperability-lti.md#launch-simulation-modules-or-simulation-tasks)) to the Simulation module Controller of the Vendor (steps 4 and 5).
+* The Simulation module Controller receives the LTI launch request, inspects the Launch details and validates the registration of the LMS.
 
 {% hint style="info" %}
 **OPTION: Validate entitlements**
 
-The Tool controller validates if the Educator (and/or the Learner) are entitled to access the requested Tool.
+The Simulation module Controller validates if the Educator (and/or the Learner) are entitled to access the requested Simulation module.
 {% endhint %}
 
-* The Simulation module controller launches the Desktop simulation module for the Learner.
+* The Simulation module Controller launches the desktop simulation module for the Learner.
 
 {% hint style="info" %}
 **ALTERNATIVE: Device handover to XR simulation module on XR device**
@@ -131,10 +131,11 @@ This requires a cross-device launch mechanism (see [XR device handover](xr-devic
 {% hint style="info" %}
 **OPTION: Send xAPI statements to the LRS**
 
-During the interaction of a Learner with a simulation module, several xAPI statements (see [Experience API](experience-api-xapi.md)) could be send to the LRS:
+During the interaction of a Learner with a simulation module, several xAPI statements (see [Experience API](experience-api-xapi.md)) could be sent to the LRS:
 
 * `Launched`, `Initialized`, and `Completed` statements about the simulation module.
 * Progress statements about simulation tasks.
+* Result statements about performance objectives and key decision moments (see [Learning analytics](../curriculum/learning-analytics.md#breakdown-of-simulation-module-into-a-hierarchy-of-activities)).
 {% endhint %}
 
 {% hint style="info" %}
