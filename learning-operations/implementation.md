@@ -52,7 +52,7 @@ A Vendor **MAY** provide expertise and advice to support the Educator in transla
 An Educator takes ownership of the implementation strategy and defines a structured approach for introducing and scaling simulation-based learning across the organisation. A Vendor supports this approach with implementation expertise, tools and guidance. The implementation should be phased, measurable and adaptable to organisational needs and priorities.
 
 {% hint style="success" %}
-An Educator **MUST** define an implementation plan, including priorities, scope, milestones, timelines, governance, and success criteria.
+An Educator **MUST** define an implementation plan, including priorities, scope, milestones, timelines, governance, business case, and success criteria.
 
 An Educator **SHOULD** include in the implementation plan the alignment of simulation-based learning activities with its curriculum (see [Curriculum alignment](../curriculum/curriculum-alignment.md)) and the qualification of Simulation trainers (see Qualified employees).
 
