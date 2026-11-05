@@ -25,14 +25,26 @@ layout:
 
 A significant proportion of any user population will have physical or visual conditions that affect how they interact with Desktop simulation modules or XR simulation modules. Most do not necessarily prevent them from wearing and using an XR headset.
 
+### Accessibility adjustments in learning and assessment
+
+Accessibility adjustments are independent of the scaffolding level and remain available at all scaffolding levels (see [Scaffolding](../curriculum/simulation-module-design.md#scaffolding)).
+
+{% hint style="success" %}
+A Simulation module **MUST** enable the Educator to determine which accessibility adjustments are permitted when the simulation module is used for assessment.
+
+A Simulation module **SHOULD** record in the learning records which accessibility adjustments were active.
+{% endhint %}
+
 ### Hearing impairments
 
 Learners can have varying degrees of hearing loss, which can affect access to spoken dialogue, instructions, and audio cues, particularly during communication training with virtual patients.
 
 {% hint style="success" %}
-A Simulation module **MUST** provide synchronised captions for spoken content required to understand or complete the simulation, including dialogue with virtual patients and describe meaningful non-speech sounds.
+A Simulation module **MUST** provide synchronised captions for spoken content required to understand or complete the simulation, including dialogue with virtual patients&#x20;
 
-A Simulation module **MUST** provide visual alternatives for audio cues that convey essential information, such as alarms, notifications, or changes in a virtual patient’s condition.
+A Simulation module **MUST** describe meaningful non-speech sounds in the captions.
+
+A Simulation module **MUST** provide visual alternatives for audio cues that convey essential information, such as alarms, notifications, or changes in a virtual patient’s condition, unless perceiving the audio cue is part of the performance objective.
 
 A Simulation module **SHOULD** provide a transcript of spoken content and meaningful audio cues for Learners to review.
 
@@ -72,15 +84,17 @@ Learners may have cognitive or language impairments resulting in differences in 
 {% hint style="success" %}
 A Simulation module **SHOULD** use clear, concise language and consistent terminology.&#x20;
 
-A Simulation module **SHOULD** present instructions in manageable steps, with explanations of unfamiliar terms and abbreviations where needed.
+A Simulation module **SHOULD** present instructions in manageable steps.
+
+A Simulation module **SHOULD** explain unfamiliar terms and abbreviations, unless knowing them is part of the performance objective.
 
 A Simulation module **SHOULD** provide a text-to-speech option for written instructions and other essential text, with controls to pause, repeat, and adjust the reading speed.
 
 A Simulation module **SHOULD** allow Learners to control the pace of written information, including sufficient time to read and the ability to revisit instructions.
 
-A Simulation module **SHOULD** avoid time pressure and allow time limits to be extended or disabled where timing is not an essential part of the task.
+A Simulation module **SHOULD** avoid time pressure where timing is not part of the performance criteria.
 
-A Simulation module **MUST** allow an Educator – applying the simulation module as an assessment – to configure which accessibility adjustments are permitted in accordance with the assessment criteria.
+A Simulation module **SHOULD** allow the Educator to extend or disable time limits.
 {% endhint %}
 
 ### Simulator sickness
