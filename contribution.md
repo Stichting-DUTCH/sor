@@ -34,9 +34,9 @@ This section describes the contribution guidelines for this SoR.
 * **Specify conditions explicitly:** state when, where and under which circumstances a requirement applies.
 * **Make exceptions explicit:** never hide exceptions in vague wording or assumptions.
 * **Use consistent structure:** apply the same hierarchy, section structure, requirement format and ordering throughout the document.
-  * **Requirement structure:** \[Actor] + \[normative verb] + \[action] + \[object] + \[conditions] + \[exceptions]. An example is: A Vendor MUST provide the identifier in UTF-8 encoding.
+  * **Requirement structure:** \[Entitiy] + \[normative verb] + \[action] + \[object] + \[conditions] + \[exceptions]. An example is: A Vendor MUST provide the identifier in UTF-8 encoding.
   * **Use capitals for parties:** the SoR includes requirements for different parties. Each parties is referenced with a capital, such as Vendor and Educator.
-  * **Actor definition:** an \[Actor] can be one of the parties, Vendor or Educator, or any other entity such as Simulation module or Simulation trainer.
+  * **Entity definition:** an \[Entity] can be one of the parties, Vendor or Educator, or any other entity such as Simulation module, a Room or a Simulation trainer.
 * **Distinguish normative from informative content:** clearly differentiate requirements from rationale, guidance, notes and examples.
 
 This is a normal text.
