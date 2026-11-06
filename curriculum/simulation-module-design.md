@@ -147,8 +147,19 @@ A Vendor **SHOULD** divide complex simulation tasks into segments.
 
 ### Version and quality
 
-Simulation modules change over time, for example when professional guidelines are updated or when the way of scoring is adjusted. A new version can affect the alignment with the curriculum and the comparability of learning results over time. Review by content experts and pilot testing with the target group before use are indications of the quality of a simulation module.
+Simulation modules change over time, for example when professional guidelines are updated or when the way of scoring is adjusted. A new version can affect the alignment with the curriculum and the comparability of learning results over time.
 
 {% hint style="success" %}
 A Vendor **MUST** inform the Educator of each new version of a simulation module and of the changes in its content.
+{% endhint %}
+
+{% hint style="warning" icon="star" %}
+**EXAMPLE: Demonstrating the quality of a simulation module**
+
+A Vendor can demonstrate the quality of a simulation module by describing:
+
+* who reviewed the content, for example practicing professionals and teachers from the relevant field who were not involved in its development;
+* which professional guidelines the content was checked against;
+* how the simulation module was pilot tested with the target group;
+* what was changed based on the review and the pilot, for example in the version history.
 {% endhint %}
