@@ -25,7 +25,7 @@ layout:
 
 This section translates the use cases as described in the scenario analysis into a conceptual design. The conceptual design includes the business processes performed by actors and served by application components and devices.
 
-<figure><img src="../.gitbook/assets/conceptual_design.png" alt=""><figcaption><p>Figure 1. Conceptual design</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/conceptual_design.png" alt=""><figcaption><p>Figure 1. Conceptual design</p></figcaption></figure>
 
 Both the Educator and the Vendor are responsible for the business processes, application components, and devices as shown in their environments.
 

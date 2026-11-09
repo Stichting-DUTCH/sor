@@ -25,11 +25,11 @@ layout:
 
 Learning analytics involves the collection, analysis, and interpretation of learning record data generated through learning experiences to understand learner behaviour, performance, and progress. These insights support the identification of learning needs, the evaluation of educational effectiveness, and the continuous improvement of learning activities and course design.
 
-<figure><img src="../.gitbook/assets/learning_analytics_anatomy.png" alt=""><figcaption><p>Figure 1. Learning analytics anatomy</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/learning_analytics_anatomy.png" alt=""><figcaption><p>Figure 1. Learning analytics anatomy</p></figcaption></figure>
 
 The diagram above shows the 'anatomy' of critical elements required for learning analytics. The elements are based on the terms used within the Experience API (xAPI) standard as prescribed in the [Digital Ecosystem](../digital-ecosystem/conceptual-design.md) section of this SoR.
 
-{% include "../.gitbook/includes/wip-learning-analytics-ana....md" %}
+{% include "../../.gitbook/includes/wip-learning-analytics-ana....md" %}
 
 ### Purpose of learning analytics
 

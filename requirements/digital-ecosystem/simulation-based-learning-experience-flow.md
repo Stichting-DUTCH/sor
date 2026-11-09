@@ -23,7 +23,7 @@ layout:
 
 # Simulation-based learning experience flow
 
-In this section, [UC4. Access and use simulation modules](../use-cases.md#uc4.-accessing-and-using-simulation-learning-tools) is further detailed into an interaction flow.&#x20;
+In this section, [UC4. Access and use simulation modules](../../appendices/use-cases.md#uc4.-accessing-and-using-simulation-learning-tools) is further detailed into an interaction flow.&#x20;
 
 The prerequisites for this flow are:
 

@@ -39,13 +39,13 @@ LTI Advantage also offers the possibility to provide access to data about users 
 
 The diagram below shows how LTI is used to integrate simulation modules from Vendors into the LMS from Educators. LTI uses the generic term Tool in its specification document. In this SoR, we use the term Simulation module, being a specialisation of a Tool.
 
-<figure><img src="../.gitbook/assets/lti.png" alt=""><figcaption><p>Figure 1. Detailed design – Learning Tools Interoperability (LTI)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/lti.png" alt=""><figcaption><p>Figure 1. Detailed design – Learning Tools Interoperability (LTI)</p></figcaption></figure>
 
 LTI supports the following use cases:
 
-* [UC3: Find and assign simulation-based learning activities](../use-cases.md#uc3.-find-and-assign-simulation-based-learning-activities)
-* [UC4: Access and use simulation modules](../use-cases.md#uc4.-access-and-use-simulation-modules)
-* [UC5: Analyse and evaluate simulation-based learning experiences](../use-cases.md#uc5.-analyse-and-evaluate-simulation-based-learning-experiences)
+* [UC3: Find and assign simulation-based learning activities](../../appendices/use-cases.md#uc3.-find-and-assign-simulation-based-learning-activities)
+* [UC4: Access and use simulation modules](../../appendices/use-cases.md#uc4.-access-and-use-simulation-modules)
+* [UC5: Analyse and evaluate simulation-based learning experiences](../../appendices/use-cases.md#uc5.-analyse-and-evaluate-simulation-based-learning-experiences)
 
 ### Initial setup between Educator and Vendor
 

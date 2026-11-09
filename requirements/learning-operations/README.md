@@ -30,4 +30,4 @@ This section describes the organisational and facility requirements for an Educa
 * [Training facilities](training-facilities.md)
 * [Support services](./#support-services)
 
-{% include "../.gitbook/includes/wip-key-success-factors-le....md" %}
+{% include "../../.gitbook/includes/wip-key-success-factors-le....md" %}
