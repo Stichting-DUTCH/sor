@@ -31,10 +31,13 @@
 * [Use cases](appendices/use-cases.md)
 * [Guiding principles](appendices/guiding-principles.md)
 * [Glossary](appendices/glossary.md)
-* [Contribution](appendices/contribution.md)
-* [Code of conduct](appendices/code-of-conduct.md)
-* [Contributors](appendices/contributors.md)
 * [Work in progress](appendices/work-in-progress.md)
 * [Release notes](appendices/release-notes.md)
-* [License](appendices/license.md)
 * [DUTCH Foundation](appendices/dutch-foundation.md)
+
+***
+
+* [License](license.md)
+* [Code of conduct](code-of-conduct.md)
+* [Contribution](contribution.md)
+* [Contributors](contributors.md)
