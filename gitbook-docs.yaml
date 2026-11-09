@@ -13,6 +13,5 @@ site:
       key: space-2
       title: DUTCH SoR WIP
       path: wip
-      draft: true
       content:
         directory: ./wip
