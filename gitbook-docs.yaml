@@ -15,4 +15,4 @@ site:
       path: wip
       draft: true
       content:
-        directory: ./copy-of-dutch-sor
+        directory: ./wip
