@@ -11,8 +11,8 @@ site:
         directory: ./
     - type: space
       key: space-2
-      title: Copy of DUTCH SoR
-      path: copy-of-dutch-sor
+      title: DUTCH SoR WIP
+      path: wip
       draft: true
       content:
         directory: ./copy-of-dutch-sor
