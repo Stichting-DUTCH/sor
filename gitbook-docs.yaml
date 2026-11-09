@@ -9,3 +9,10 @@ site:
       default: true
       content:
         directory: ./
+    - type: space
+      key: space-2
+      title: Copy of DUTCH SoR
+      path: copy-of-dutch-sor
+      draft: true
+      content:
+        directory: ./copy-of-dutch-sor
