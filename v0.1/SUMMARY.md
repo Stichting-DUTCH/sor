@@ -1,8 +1,9 @@
 # Table of contents
 
+* [Introduction](README.md)
+
 ## Requirements
 
-* [Introduction](README.md)
 * [Curriculum](requirements/curriculum/README.md)
   * [Conceptual model](requirements/curriculum/conceptual-model.md)
   * [Curriculum alignment](requirements/curriculum/curriculum-alignment.md)
@@ -31,10 +32,16 @@
 * [Use cases](appendices/use-cases.md)
 * [Guiding principles](appendices/guiding-principles.md)
 * [Glossary](appendices/glossary.md)
-* [Contribution](appendices/contribution.md)
-* [Code of conduct](appendices/code-of-conduct.md)
-* [Contributors](appendices/contributors.md)
-* [Work in progress](appendices/work-in-progress.md)
-* [Release notes](appendices/release-notes.md)
-* [License](appendices/license.md)
 * [DUTCH Foundation](appendices/dutch-foundation.md)
+
+## Community
+
+* [Contribution](community/contribution.md)
+* [Contributors](community/contributors.md)
+* [Work in progress](community/work-in-progress.md)
+* [Release notes](community/release-notes.md)
+
+***
+
+* [License](license.md)
+* [Code of conduct](code-of-conduct.md)
