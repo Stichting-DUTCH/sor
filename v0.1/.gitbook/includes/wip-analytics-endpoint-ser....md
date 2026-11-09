@@ -31,5 +31,5 @@ These attributes are communicated as an [extension claim](https://www.imsglobal.
 
 _Solution 2: Out-of-band registration of endpoint and additional Context claim_
 
-An alternative solution is to share the `endpoint_url`,  `token_url`, and `scopes` out-of-band during the initial setup. The `registration_id` is already part of the Context claim included in the LTI launch request (see [LTI launch simulation modules or tasks](../../digital-ecosystem/learning-tools-interoperability-lti.md#launch-simulation-modules-or-simulation-tasks)).
+An alternative solution is to share the `endpoint_url`,  `token_url`, and `scopes` out-of-band during the initial setup. The `registration_id` is already part of the Context claim included in the LTI launch request (see [LTI launch simulation modules or tasks](../../requirements/digital-ecosystem/learning-tools-interoperability-lti.md#launch-simulation-modules-or-simulation-tasks)).
 {% endhint %}

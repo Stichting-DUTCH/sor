@@ -29,7 +29,7 @@ The [conceptual design](conceptual-design.md) builds upon the capabilities of th
 
 The diagram below shows how xAPI is used to share learning records as xAPI Statements from Vendors to Educators.
 
-<figure><img src="../.gitbook/assets/xapi.png" alt=""><figcaption><p>Figure 1. Detailed design – Experience API (xAPI) </p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/xapi.png" alt=""><figcaption><p>Figure 1. Detailed design – Experience API (xAPI) </p></figcaption></figure>
 
 ### Initial setup between Educator and Vendor
 
@@ -47,7 +47,7 @@ A Vendor **SHOULD** offer an xAPI Admin UI enabling Technical support officers f
 
 A Vendor needs to have the details about the LRS to be able to send xAPI statements about a simulation-based learning experience from a Learner to the LRS.
 
-{% include "../.gitbook/includes/wip-analytics-endpoint-ser....md" %}
+{% include "../../.gitbook/includes/wip-analytics-endpoint-ser....md" %}
 
 {% hint style="success" %}
 An Educator **SHOULD** share `endpoint_url`, `token_url`, and `scopes` out-of-band during the initial setup between Vendor and Educator.
@@ -71,7 +71,7 @@ The Learner enters the simulation module and starts learning. The simulation mod
 
 <table><thead><tr><th width="133">Verb</th><th>Description</th></tr></thead><tbody><tr><td><code>Launched</code></td><td>Indicates that the simulation module was successfully launched. The Access Handler is responsible for sending this Statement to the LRS.</td></tr><tr><td><code>Abandoned</code></td><td>Indicates that the simulation module session was abnormally terminated by a Learner's action (or due to a system failure). The Access Handler is responsible for sending this Statement to the LRS.</td></tr><tr><td><code>Initialized</code></td><td>Used by the Simulation module to indicate that it has been fully initialised. The "Initialized" statement MUST follow, within a reasonable period of time, the "Launched" statement created by the Access Handler.</td></tr><tr><td><code>Completed</code></td><td>Indicates the Learner viewed or did all of the relevant activities in a simulation module.</td></tr><tr><td><code>Terminated</code></td><td>Indicates that the simulation module was terminated by the Learner and that the simulation module will not be sending any more statements for the launched session.</td></tr><tr><td><code>Passed</code></td><td>The Learner attempted and succeeded in a judged activity in the simulation module.</td></tr><tr><td><code>Failed</code></td><td>The Learner attempted and failed in a judged activity in the simulation module.</td></tr></tbody></table>
 
-{% include "../.gitbook/includes/work-in-progress-dutch-xap....md" %}
+{% include "../../.gitbook/includes/work-in-progress-dutch-xap....md" %}
 
 {% hint style="success" %}
 A Vendor **SHOULD** offer simulation modules certified for xAPI 2.0.

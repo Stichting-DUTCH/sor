@@ -29,7 +29,7 @@ The [conceptual design](conceptual-design.md) builds upon the capabilities of [C
 
 The diagram below shows how Thin Common Cartridge is used to import simulation module metadata into applications from the Educator. In this SoR we use Thin Common Cartridge as all simulation modules and simulation tasks are launched with LTI resource links.
 
-<figure><img src="../.gitbook/assets/tcc.png" alt=""><figcaption><p>Figure 1. Detailed design – Thin Common Cartridge</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/tcc.png" alt=""><figcaption><p>Figure 1. Detailed design – Thin Common Cartridge</p></figcaption></figure>
 
 ### Register and update simulation module metadata
 
@@ -73,4 +73,4 @@ An Educator **MUST** ensure its applications are able to import Thin Common Cart
 
 The actual metadata for simulation modules is determined based on the requirements within the Curriculum section of this SoR. Metadata serves different use cases and is critical for Educators to integrate simulation modules into the educational design of the curriculum and the learning operations.
 
-{% include "../.gitbook/includes/wip-define-mandatory-and-o....md" %}
+{% include "../../.gitbook/includes/wip-define-mandatory-and-o....md" %}

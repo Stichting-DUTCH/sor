@@ -25,7 +25,7 @@ layout:
 
 This section describes a conceptual model for integrating simulation-based learning into Educators' accredited programmes for health Educations. The diagram below describes how Simulation modules are integrated into these curricula.
 
-<figure><img src="../.gitbook/assets/curriculum.png" alt=""><figcaption><p>Figure 1. Integrating Simulation modules within Educator programmes</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/curriculum.png" alt=""><figcaption><p>Figure 1. Integrating Simulation modules within Educator programmes</p></figcaption></figure>
 
 ### Concepts: EPA, Learning activity, Learning experience, and Tool
 
@@ -51,7 +51,7 @@ An example curriculum is the [EPA library](https://epabibliotheek.nl/) of the Co
   * _CanMeds:_ Vakinhoudelijk handelen, Communicatie en Professionaliteit
 {% endhint %}
 
-{% include "../.gitbook/includes/wip-competency-definitions....md" %}
+{% include "../../.gitbook/includes/wip-competency-definitions....md" %}
 
 ### Design learning activities in courses and programmes
 

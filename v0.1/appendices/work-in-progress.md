@@ -37,24 +37,24 @@ In addition to these major challenges, we continue to enhance the documentation 
 
 ### Challenge 1: Competency semantics
 
-{% include ".gitbook/includes/wip-competency-definitions....md" %}
+{% include "../.gitbook/includes/wip-competency-definitions....md" %}
 
 ### Challenge 2: Learning analytics anatomy and xAPI profiles
 
-{% include ".gitbook/includes/wip-learning-analytics-ana....md" %}
+{% include "../.gitbook/includes/wip-learning-analytics-ana....md" %}
 
-{% include ".gitbook/includes/wip-analytics-endpoint-ser....md" %}
+{% include "../.gitbook/includes/wip-analytics-endpoint-ser....md" %}
 
-{% include ".gitbook/includes/work-in-progress-dutch-xap....md" %}
+{% include "../.gitbook/includes/work-in-progress-dutch-xap....md" %}
 
 ### Challenge 3: Mandatory and optional metadata
 
-{% include ".gitbook/includes/wip-define-mandatory-and-o....md" %}
+{% include "../.gitbook/includes/wip-define-mandatory-and-o....md" %}
 
 ### Challenge 4: XR device handover
 
-{% include ".gitbook/includes/wip-xr-device-handoverthe-....md" %}
+{% include "../.gitbook/includes/wip-xr-device-handoverthe-....md" %}
 
 ### Challenge 5: Key success factors learning operations
 
-{% include ".gitbook/includes/wip-key-success-factors-le....md" %}
+{% include "../.gitbook/includes/wip-key-success-factors-le....md" %}

@@ -25,13 +25,13 @@ layout:
 
 The [conceptual design](conceptual-design.md) includes a 'DUTCH custom standard' enabling a Learner to transfer a session from a web browser to the XR simulation module on an XR device. This standard is required as XR simulation modules run on the XR device and the LTI launch of a simulation module is initiated from a different device (e.g. laptop, tablet, or phone).
 
-{% include "../.gitbook/includes/wip-xr-device-handoverthe-....md" %}
+{% include "../../.gitbook/includes/wip-xr-device-handoverthe-....md" %}
 
 ### Detailed design
 
 The diagram below shows how the XR device handover could be implemented by Vendors.
 
-<figure><img src="../.gitbook/assets/xr_handover.png" alt=""><figcaption><p>Figure 1. Detailed design – XR device handover</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/xr_handover.png" alt=""><figcaption><p>Figure 1. Detailed design – XR device handover</p></figcaption></figure>
 
 ### Start XR simulation module and initiate session
 
