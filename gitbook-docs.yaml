@@ -4,14 +4,14 @@ site:
   structure:
     - type: space
       key: space-1
-      title: DUTCH SoR v0.1
+      title: DUTCH SoR WIP
       path: v0
       default: true
       content:
         directory: ./
     - type: space
       key: space-2
-      title: DUTCH SoR WIP
+      title: DUTCH SoR v0.1
       path: wip
       content:
-        directory: ./wip
+        directory: ./v0.1
