@@ -1,8 +1,9 @@
 # Table of contents
 
+* [Introduction](README.md)
+
 ## Requirements
 
-* [Introduction](README.md)
 * [Curriculum](requirements/curriculum/README.md)
   * [Conceptual model](requirements/curriculum/conceptual-model.md)
   * [Curriculum alignment](requirements/curriculum/curriculum-alignment.md)
