@@ -5,13 +5,13 @@ site:
     - type: space
       key: space-1
       title: DUTCH SoR WIP
-      path: v0
+      path: wip2
       default: true
       content:
         directory: ./
     - type: space
       key: space-2
       title: DUTCH SoR v0.1
-      path: wip
+      path: v0
       content:
         directory: ./v0.1
