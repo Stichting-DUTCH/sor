@@ -28,7 +28,7 @@ This section describes the contribution guidelines for this SoR.
 * **Write in English:** the SoR is written in English, as the target audience includes international software developers.
 * **Be precise:** state requirements, definitions, conditions, and exceptions explicitly.
 * **Use normative language consistently:** use key words MUST, MUST NOT, SHOULD, SHOULD NOT, and MAY to indicate requirement levels as described in [RFC2119](https://www.rfc-editor.org/info/rfc2119/).
-* **One concept, one term:** use a single preferred term of each concept. Each concept is defined in the [Glossary](appendices/glossary.md).
+* **One concept, one term:** use a single preferred term of each concept. Each concept is defined in the [Glossary](../appendices/glossary.md).
 * **Separate meaning from obligation:** definitions explain what something is; requirements explain what someone must do.
 * **Write atomic requirements:** prefer one principle obligation per sentence or requirement.
 * **Specify conditions explicitly:** state when, where and under which circumstances a requirement applies.

@@ -56,13 +56,19 @@ The following sections are appendices:
 * [**Use cases**](appendices/use-cases.md) detail how an Educator applies simulation-based learning in their programmes, learning operations, and learning experiences. The SoR is intended to support these use cases.
 * [**Guiding principles**](appendices/guiding-principles.md) establish the guiding principles for defining, updating, and governing the requirements in this SoR, providing a shared foundation for balancing and addressing the interests and concerns of Educators and Vendors.
 * [**Glossary**](appendices/glossary.md) defines all terms used within the SoR.
-* [**Contribution**](contribution.md) describes the guidelines for contributing and the processes of change and release management.
-* [**Code of conduct**](code-of-conduct.md) specifies collaboration rules and expectations from all persons actively contributing to the SoR.
-* [**Contributors**](contributors.md) acknowledges the individuals and organisations who have contributed to the development, review, and maintenance of this SoR.
-* [**Work in progress**](appendices/work-in-progress.md) lists the major design challenges we are facing in creating the Statement of Requirement.
-* [**Release notes**](appendices/release-notes.md) provides an overview of the release history of the SoR, highlighting the changes, updates, and improvements introduced in each version.
-* [**License**](license.md) defines how you can use, modify, and distribute this SoR.
 * [**DUTCH Foundation**](appendices/dutch-foundation.md) gives background information about the DUTCH foundation.
+
+The following sections show information for the community contributing to the SoR:
+
+* [**Contribution**](community/contribution.md) describes the guidelines for contributing and the processes of change and release management.
+* [**Contributors**](community/contributors.md) acknowledges the individuals and organisations who have contributed to the development, review, and maintenance of this SoR.
+* [**Work in progress**](community/work-in-progress.md) lists the major design challenges we are facing in creating the Statement of Requirement.
+* [**Release notes**](community/release-notes.md) provides an overview of the release history of the SoR, highlighting the changes, updates, and improvements introduced in each version.
+
+Finally, this SoR has a license and code of conduct.
+
+* [**License**](license.md) defines how you can use, modify, and distribute this SoR.
+* [**Code of conduct**](code-of-conduct.md) specifies collaboration rules and expectations from all persons actively contributing to the SoR.
 
 ### Target audience
 
