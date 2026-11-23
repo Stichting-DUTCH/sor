@@ -25,7 +25,7 @@ layout:
 
 Simulation module design describes how a simulation module supports the simulation tasks within a learning activity: whole-task practice, part-task practice and orientation-based practice. Simulation tasks can be practised with or without a scenario, individually or in a team, and in any simulation modality: screen-based, XR, manikin-based or with simulated patients.
 
-Each whole-task practice and each part-task practice is directed at performance objectives and has performance criteria. The Script elaborates each simulation task in content and technical terms. Fidelity is chosen to serve the performance objective; higher fidelity is not by definition more effective. The requirements and metadata in this theme provide the information an Educator needs for Curriculum alignment.
+Each whole-task practice and each part-task practice is directed at performance objectives and has performance criteria that are used for feedback and assessment. The Script elaborates each simulation task in content and technical terms. The level and type of fidelity are chosen to serve the performance objectives; higher fidelity does not necessarily lead to more effective learning. The requirements and metadata in this theme provide the information an Educator needs for Curriculum alignment.
 
 ### Alignment with the curriculum framework
 
@@ -95,7 +95,7 @@ A Vendor **SHOULD** enable the Simulation trainer to assign the roles in a simul
 
 ### Progression and flexible routes
 
-The Educator determines the sequence of simulation-based learning activities. A simulation module supports flexible learning paths when the Educator and the Simulation trainer, not the simulation module, decide on access, sequence and support.
+The Educator determines the sequence of simulation-based learning activities. A simulation module supports flexible learning paths by allowing the Educator and the Simulation trainer to determine access, sequence and the level of support, rather than having these decisions dicated by the simulation module.
 
 {% hint style="success" %}
 A Vendor **SHOULD NOT** restrict access to a simulation task based on the completion of other simulation tasks, unless the Educator sets this restriction in the simulation module.

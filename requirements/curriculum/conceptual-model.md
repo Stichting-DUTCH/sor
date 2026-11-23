@@ -23,13 +23,13 @@ layout:
 
 # Conceptual model
 
-This section describes a conceptual model for integrating simulation-based learning into Educators' accredited programmes for health Educations. The diagram below describes how Simulation modules are integrated into these curricula.
+This section describes a conceptual model for integrating simulation-based learning into Educators' accredited programmes in healthcare. The diagram below describes how Simulation modules are integrated into these curricula.
 
 <figure><img src="../../.gitbook/assets/curriculum.png" alt=""><figcaption><p>Figure 1. Integrating Simulation modules within Educator programmes</p></figcaption></figure>
 
 ### Concepts: EPA, Learning activity, Learning experience, and Tool
 
-The core of the model is based on the four highlighted elements: Entrustable Professional Activity (EPA), Learning activity, Learning activity experience and Tool. These elements are colour-coded to enhance the readability of the model. The _EPA_ describes the competency items for specific workplace activities. An EPA is designed by an Accreditation body that accredits programmes from Educators. An Educator designs and offers _Learning activities_ that enable Learners to learn the competencies from the EPA. A _Learning experience_ is the actual execution of a learning activity in which a learner engages. Finally, _Tools_ can be used to serve learning experiences. Tools are offered by Vendors to the Educator.
+The core of the model is based on the four highlighted elements: Entrustable Professional Activity (EPA), Learning activity, Learning activity experience and Tool. These elements are colour-coded to enhance the readability of the model. An _EPA_ describes a professional activity that can be entrusted to a Learner once the required competence has been demonstrated. An EPA is designed by an Accreditation body that accredits programmes from Educators. An Educator designs and offers _Learning activities_ that enable Learners to develop the competencies required for the EPA. A _Learning experience_ is the actual execution of a learning activity in which a learner engages. Finally, _Tools_ can be used to serve learning experiences. Tools are offered by Vendors to the Educator.
 
 ### Structure EPAs in Learning trajectories of an Education
 

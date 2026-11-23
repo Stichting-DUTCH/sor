@@ -6,7 +6,7 @@ Assessment describes how the results of simulation-based learning experiences ca
 
 A learning result is one source of evidence. Decisions on a Learner’s competence or level of supervision are made by the Educator, based on multiple sources of evidence, including evidence from the workplace.
 
-A simulation module provides a learning result. The Educator combines learning results as evidences into the result of a learning activity. Simulation-based learning experiences assesses performance at the level “shows how” of Miller’s pyramid, as defined in the Glossary. The level “does” requires evidence from the workplace.
+A simulation module provides learning results as evidence of the performance of a Learner. The Educator interprets learning results and combines them with other evidence to determine whether the Learner has achieved the learning objectives of a learning activity. Simulation-based learning experiences provide evidence at the level “shows how” of Miller’s pyramid, as defined in the Glossary. The level “does” requires evidence from the workplace.
 
 For decisions on independent practice, data on the decisions of the Learner and on the recognition of deviations is generally the most informative. Which learning record data is used for which decision is part of the assessment design of the Educator.
 

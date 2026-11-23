@@ -23,7 +23,7 @@ layout:
 
 # Implementation
 
-The implementation of new simulation modules at an Educator involves systematic introduction, integration, and adoption across relevant educational and operational processes. It encompasses the organisational and operational aspects of new technologies, including the transition from existing practices to new ways of working and learning.
+Implementing new simulation modules requires an Educator to take a structured approach to their introduction, integration and adoption across educational, technical and operational processes. It encompasses the organisational and operational aspects of new technologies, including the transition from existing practices to new ways of working and learning.
 
 {% hint style="warning" icon="star" %}
 **EXAMPLE: SIMREADY**

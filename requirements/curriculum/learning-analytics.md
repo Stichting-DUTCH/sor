@@ -126,5 +126,5 @@ A Simulation module that provides an observation instrument **SHOULD** generate 
 Who may view which learning record data depends on how the Educator uses a simulation-based learning activity, for example as practice or as assessment. Learners benefit from access to their own data, for example to discuss their progress with a Supervisor or to include it in their portfolio.
 
 {% hint style="success" %}
-Both Parties **SHOULD** enable a Learner to view and export its learning record data.
+Both Parties **SHOULD** enable a Learner to view and export their own learning record data.
 {% endhint %}

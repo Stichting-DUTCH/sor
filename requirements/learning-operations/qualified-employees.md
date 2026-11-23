@@ -27,7 +27,7 @@ Qualified employees are a key element of effective learning operations involving
 
 ### Roles for simulation-based learning experiences
 
-In the delivery of simulation-based learning experiences the following roles are important to organise as Educator:
+In the delivery of simulation-based learning experiences, an Educator assigns the responsibilities for the following roles:
 
 1. **Simulation trainer** guides simulation-based learning experiences as either an:
    1. **Instructor** guiding simulation tasks (in SimZone 1 or 2), giving corrective feedback during or directly after the simulation task.
@@ -39,7 +39,7 @@ In the delivery of simulation-based learning experiences the following roles are
 {% hint style="info" %}
 **NOTE: Roles are not necessarily functions or persons**
 
-The above description does not imply that a single person or a single function should perform a single role. A person can be assigned to do multiple roles. For example, a Teacher can be assigned to be the Instructor of one simulation-based learning experience and Facilitator of another. Or a technical employee can be Technical support officer and Instructor of an orientation-based practice. Especially the Learning process coordinator role is mostly performed by a Supervisor or Teacher.
+The above description does not imply that a single person or a single function should perform a single role. A person can be assigned to do multiple roles. For example, a Teacher can be assigned to be the Instructor of one simulation-based learning experience and Facilitator of another. Or a technical employee can be Technical support officer and Instructor of an orientation-based practice. Especially the Learning process coordinator role is mostly performed by a Supervisor or Teacher. Facilitating is therefore one way of guiding: in this SoR, Facilitator and Instructor are both specialisations of the Simulation trainer.
 {% endhint %}
 
 {% hint style="success" %}
