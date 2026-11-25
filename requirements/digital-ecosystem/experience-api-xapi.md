@@ -38,19 +38,19 @@ xAPI requires an initial setup between Educator and Vendor. In the diagram this 
 In this process all relevant authentication credentials are exchanged. The Technical support officer from an Educator registers all required credentials via the xAPI admin UI of the Simulation module Controller from the Vendor.
 
 {% hint style="success" %}
-#### XAPI-010 <a href="#xapi-010" id="xapi-010"></a>
+#### <a href="#xapi-010" id="xapi-010">XAPI-010</a>
 
 An Educator **SHOULD** use a an LRS certified for xAPI 2.0.
 {% endhint %}
 
 {% hint style="success" %}
-#### XAPI-020 <a href="#xapi-020" id="xapi-020"></a>
+#### <a href="#xapi-020" id="xapi-020">XAPI-020</a>
 
 An Educator **SHOULD** set up the xAPI Statement API connection between Educator and Vendor.
 {% endhint %}
 
 {% hint style="success" %}
-#### XAPI-030 <a href="#xapi-030" id="xapi-030"></a>
+#### <a href="#xapi-030" id="xapi-030">XAPI-030</a>
 
 A Vendor **SHOULD** offer an xAPI Admin UI enabling Technical support officers from Educator to set up an xAPI Statement API connection with their LRS.
 {% endhint %}
@@ -60,13 +60,13 @@ A Vendor needs to have the details about the LRS to be able to send xAPI stateme
 {% include "../../.gitbook/includes/wip-analytics-endpoint-ser....md" %}
 
 {% hint style="success" %}
-#### XAPI-050 <a href="#xapi-050" id="xapi-050"></a>
+#### <a href="#xapi-050" id="xapi-050">XAPI-050</a>
 
 An Educator **SHOULD** share `endpoint_url`, `token_url`, and `scopes` out-of-band during the initial setup between Vendor and Educator.
 {% endhint %}
 
 {% hint style="success" %}
-#### XAPI-060 <a href="#xapi-060" id="xapi-060"></a>
+#### <a href="#xapi-060" id="xapi-060">XAPI-060</a>
 
 An Educator **MAY** ensure its LMS includes the Analytics endpoint claim as a [Vendor specific extension claim](https://www.imsglobal.org/spec/lti/v1p3/#vendor-specific-extension-claims) in the launch request.
 {% endhint %}
@@ -90,19 +90,19 @@ The Learner enters the simulation module and starts learning. The simulation mod
 {% include "../../.gitbook/includes/work-in-progress-dutch-xap....md" %}
 
 {% hint style="success" %}
-#### XAPI-070 <a href="#xapi-070" id="xapi-070"></a>
+#### <a href="#xapi-070" id="xapi-070">XAPI-070</a>
 
 A Vendor **SHOULD** offer simulation modules certified for xAPI 2.0.
 {% endhint %}
 
 {% hint style="success" %}
-#### XAPI-080 <a href="#xapi-080" id="xapi-080"></a>
+#### <a href="#xapi-080" id="xapi-080">XAPI-080</a>
 
 A Vendor **SHOULD** send xAPI statements according to the requirements set in the [Learning analytics](../curriculum/learning-analytics.md#generate-progress-and-result-statements-about-activities) section.
 {% endhint %}
 
 {% hint style="success" %}
-#### XAPI-040 <a href="#xapi-040" id="xapi-040"></a>
+#### <a href="#xapi-040" id="xapi-040">XAPI-040</a>
 
 A Vendor **SHOULD** implement a caching mechanism to send statements at a later moment when the XR simulation module is run in offline mode.
 {% endhint %}

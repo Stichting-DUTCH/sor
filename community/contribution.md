@@ -42,7 +42,7 @@ This section describes the contribution guidelines for this SoR.
   * **Prefix per page:** TCC (Thin Common Cartridge), LTI (Learning Tools Interoperability), XAPI (Experience API), XR (XR device handover), SMD (Simulation module design), LA (Learning analytics), AS (Assessment) and CA (Curriculum alignment). A new page with requirements gets its own prefix.
   * **Number in steps of 10:** labels are numbered 010, 020, 030 and so on. A new requirement takes a free number between the labels of the requirements it belongs with, such as TCC-015, or the next step of 10 at the end of the page.
   * **Never reuse a label:** a label stays with its requirement when the requirement moves. The label of a removed requirement is not used again. The order of the labels therefore does not have to follow the order of the page.
-  * **Label syntax:** in the GitBook editor, start the green box with a heading 3 holding the label, then open the Options menu of the heading, choose Edit anchor and set the anchor to the label in lower case. In Markdown this is `#### TCC-010 <a href="#tcc-010" id="tcc-010"></a>` as the first line inside the hint.
+  * **Label syntax:** in the GitBook editor, start the green box with a heading 3 holding the label, then open the Options menu of the heading, choose Edit anchor and set the anchor to the label in lower case. In Markdown this is `#### <a href="#tcc-010" id="tcc-010">TCC-010</a>` as the first line inside the hint.
 
 This is a normal text.
 
