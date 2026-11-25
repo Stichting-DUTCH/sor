@@ -54,6 +54,7 @@ The following sections of the SoR include requirements for Vendors or Educators:
 The following sections are appendices:
 
 * [**Use cases**](appendices/use-cases.md) detail how an Educator applies simulation-based learning in their programmes, learning operations, and learning experiences. The SoR is intended to support these use cases.
+* [**Procurement lifecycle:**](appendices/procurement-lifecycle.md) putting the SoR in action as an Educator or Vendor during different scenario's and stages of the procurement lifecycle.
 * [**Guiding principles**](appendices/guiding-principles.md) establish the guiding principles for defining, updating, and governing the requirements in this SoR, providing a shared foundation for balancing and addressing the interests and concerns of Educators and Vendors.
 * [**Glossary**](appendices/glossary.md) defines all terms used within the SoR.
 * [**DUTCH Foundation**](appendices/dutch-foundation.md) gives background information about the DUTCH foundation.

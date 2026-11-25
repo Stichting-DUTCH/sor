@@ -30,6 +30,7 @@
 ## Appendices
 
 * [Use cases](appendices/use-cases.md)
+* [Procurement lifecycle](appendices/procurement-lifecycle.md)
 * [Guiding principles](appendices/guiding-principles.md)
 * [Glossary](appendices/glossary.md)
 * [DUTCH Foundation](appendices/dutch-foundation.md)
