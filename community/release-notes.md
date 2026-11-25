@@ -25,7 +25,7 @@ layout:
 
 This page provides an overview of the release history of the SoR, highlighting the changes, updates, and improvements introduced in each version. It serves as a reference for tracking the document's evolution and ensuring transparency regarding the latest requirements, revisions, and clarifications. Each release entry includes a summary of the key changes to help readers stay informed and identify the most relevant updates.
 
-<table><thead><tr><th width="77.9140625">Version</th><th width="115.55078125">Release date</th><th width="125.37109375">Change type</th><th width="429.3515625">Description</th></tr></thead><tbody><tr><td>0.1</td><td>09-11-2026</td><td>Draft release</td><td>Draft release of the SoR based on desk research, expert interviews, and input from the working groups.</td></tr></tbody></table>
+<table><thead><tr><th width="77.9140625">Version</th><th width="115.55078125">Release date</th><th width="125.37109375">Change type</th><th width="429.3515625">Description</th></tr></thead><tbody><tr><td>WIP</td><td>Not released</td><td>Improvement</td><td>Each requirement in Digital ecosystem (Thin Common Cartridge, LTI, xAPI, XR device handover) and Curriculum (Simulation module design, Learning analytics, Assessment, Curriculum alignment) has its own green box with a label, such as TCC-010, that is a linkable anchor. The Learning analytics requirement on the purposes of learning record data is now a green box instead of a grey one. The labelling rules are in <a href="contribution.md">Contribution</a>.</td></tr><tr><td>0.1</td><td>09-11-2026</td><td>Draft release</td><td>Draft release of the SoR based on desk research, expert interviews, and input from the working groups.</td></tr></tbody></table>
 
 ### Latest version
 

@@ -38,6 +38,11 @@ This section describes the contribution guidelines for this SoR.
   * **Use capitals for parties:** the SoR includes requirements for different parties. Each parties is referenced with a capital, such as Vendor and Educator.
   * **Entity definition:** an \[Entity] can be one of the parties, Vendor or Educator, or any other entity such as Simulation module, a Room or a Simulation trainer.
 * **Distinguish normative from informative content:** clearly differentiate requirements from rationale, guidance, notes and examples.
+* **Label each requirement:** each requirement has its own green box that starts with a label, such as TCC-010. The label is a linkable anchor, such as `thin-common-cartridge#tcc-010`.
+  * **Prefix per page:** TCC (Thin Common Cartridge), LTI (Learning Tools Interoperability), XAPI (Experience API), XR (XR device handover), SMD (Simulation module design), LA (Learning analytics), AS (Assessment) and CA (Curriculum alignment). A new page with requirements gets its own prefix.
+  * **Number in steps of 10:** labels are numbered 010, 020, 030 and so on. A new requirement takes a free number between the labels of the requirements it belongs with, such as TCC-015, or the next step of 10 at the end of the page.
+  * **Never reuse a label:** a label stays with its requirement when the requirement moves. The label of a removed requirement is not used again. The order of the labels therefore does not have to follow the order of the page.
+  * **Label syntax:** in the GitBook editor, start the green box with a heading 3 holding the label, then open the Options menu of the heading, choose Edit anchor and set the anchor to the label in lower case. In Markdown this is `#### TCC-010 <a href="#tcc-010" id="tcc-010"></a>` as the first line inside the hint.
 
 This is a normal text.
 
