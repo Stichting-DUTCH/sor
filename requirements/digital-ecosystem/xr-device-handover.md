@@ -44,6 +44,8 @@ The Access handler of the Simulation module Controller does not redirect a Learn
 The XR simulation module in the diagram is served in this XR device handover protocol by the XR simulation module Plugin. This plugin has a Session Manager service that manages the handover of a session from the Simulation module Controller to the XR simulation module. This service has two interfaces: Session Manager UI and XR Launcher Client. The Session Manager UI allows a Learner to scan the QR code. The XR Launcher Client allows the Session Manager to interact with the XR Launcher API from the Simulation Module Controller.
 
 {% hint style="success" %}
+#### Requirement
+
 #### <a href="#xr-010" id="xr-010">XR-010</a>
 
 A Vendor **MUST** offer an XR device handover protocol to launch and initialise XR simulation modules.

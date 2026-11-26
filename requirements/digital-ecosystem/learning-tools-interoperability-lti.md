@@ -82,6 +82,8 @@ The Simulation trainer or Learner interacts with the Planner UI. The Learning ac
 This Deep Linking Response message includes the URI that Learners can use to launch the simulation module or simulation task. The URI is added to the Learning activity.
 
 {% hint style="success" %}
+#### Requirement
+
 #### <a href="#lti-050" id="lti-050">LTI-050</a>
 
 A Vendor **SHOULD** offer simulation modules certified as Tool for LTI Deep Linking 2.0 (DL).
@@ -98,12 +100,12 @@ The launch request is processed by the Access handler service from the Simulatio
 The Access handler launches the simulation module for the Learner. For desktop simulation modules this in practice is a redirect to the web-based learning application offering the simulation modules. For XR simulation modules this requires an [XR device handover](xr-device-handover.md).
 
 {% hint style="success" %}
+#### Requirements
+
 #### <a href="#lti-060" id="lti-060">LTI-060</a>
 
 A Vendor **MUST** offer simulation modules certified as Tool for LTI 1.3.
-{% endhint %}
 
-{% hint style="success" %}
 #### <a href="#lti-070" id="lti-070">LTI-070</a>
 
 An Educator **MUST** ensure its LMS sends the following message claims as part of the launch request:
@@ -133,18 +135,16 @@ The diagram intentionally does not include any services involved in calculating 
 In order to send the Learning results to the LMS, the Vendor needs to receive details about the line items as part of the launch request. LTI prescribes the [Assignment and Grade service claim](https://www.imsglobal.org/spec/lti-ags/v2p0/#assignment-and-grade-service-claim) for this purpose.
 
 {% hint style="success" %}
+#### Requirements
+
 #### <a href="#lti-090" id="lti-090">LTI-090</a>
 
 A Vendor **SHOULD** offer simulation modules certified as Tool for LTI Assignment & Grade services 2.0.
-{% endhint %}
 
-{% hint style="success" %}
 #### <a href="#lti-100" id="lti-100">LTI-100</a>
 
 A Vendor **SHOULD** implement a caching mechanism to send learning results at a later moment when the XR simulation module is run in offline mode.
-{% endhint %}
 
-{% hint style="success" %}
 #### <a href="#lti-080" id="lti-080">LTI-080</a>
 
 An Educator **SHOULD** ensure its LMS includes the Assignment and Grade service claim in the launch request.
@@ -153,6 +153,8 @@ An Educator **SHOULD** ensure its LMS includes the Assignment and Grade service 
 Not all Vendors will be able to implement LTI AGS. In order to support the use case of viewing learning results, each Vendor also offers a Report UI to Learners. In this Report UI, the Learning results from the simulation-based learning experience are shared.
 
 {% hint style="success" %}
+#### Requirement
+
 #### <a href="#lti-110" id="lti-110">LTI-110</a>
 
 A Vendor **MUST** offer a Report UI where Learners are able to view and download Learning results from a simulation-based learning experience.
