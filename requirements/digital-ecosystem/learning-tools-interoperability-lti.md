@@ -54,6 +54,8 @@ LTI requires an initial setup between Educator and Vendor. In the diagram this p
 In this process all relevant authentication credentials (e.g. clientId, registration and deployment identifiers) are exchanged. The Technical support officer from an Educator registers all required credentials via the LTI admin UI of the LMS from the Educator and the Simulation module Controller from the Vendor.
 
 {% hint style="success" %}
+#### Requirements
+
 #### <a href="#lti-010" id="lti-010">LTI-010</a>
 
 An Educator **MUST** use an LMS certified for LTI 1.3.
