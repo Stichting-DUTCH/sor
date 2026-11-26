@@ -57,21 +57,15 @@ In this process all relevant authentication credentials (e.g. clientId, registra
 #### <a href="#lti-010" id="lti-010">LTI-010</a>
 
 An Educator **MUST** use an LMS certified for LTI 1.3.
-{% endhint %}
 
-{% hint style="success" %}
 #### <a href="#lti-020" id="lti-020">LTI-020</a>
 
 An Educator **SHOULD** use an LMS certified for LTI Deep Linking 2.0 (DL), and LTI Assignment & Grade Services 2.0 (AGS).
-{% endhint %}
 
-{% hint style="success" %}
 #### <a href="#lti-030" id="lti-030">LTI-030</a>
 
 An Educator **MUST** set up the LTI connection between LMS and Vendor.
-{% endhint %}
 
-{% hint style="success" %}
 #### <a href="#lti-040" id="lti-040">LTI-040</a>
 
 A Vendor **MUST** offer an LTI Admin UI enabling Technical support officers from Educator to set up an LTI connection with their LMS.
