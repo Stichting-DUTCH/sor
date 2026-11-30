@@ -54,13 +54,13 @@ LTI requires an initial setup between Educator and Vendor. In the diagram this p
 In this process all relevant authentication credentials (e.g. clientId, registration and deployment identifiers) are exchanged. The Technical support officer from an Educator registers all required credentials via the LTI admin UI of the LMS from the Educator and the Simulation module Controller from the Vendor.
 
 {% hint style="success" %}
-`LTI-010` An Educator **MUST** use an LMS certified for LTI 1.3.
+`ECO-LTI-0010` An Educator **MUST** use an LMS certified for LTI 1.3.
 
-`LTI-020` An Educator **SHOULD** use an LMS certified for LTI Deep Linking 2.0 (DL), and LTI Assignment & Grade Services 2.0 (AGS).
+`ECO-LTI-0020` An Educator **SHOULD** use an LMS certified for LTI Deep Linking 2.0 (DL), and LTI Assignment & Grade Services 2.0 (AGS).
 
-`LTI-030` An Educator **MUST** set up the LTI connection between LMS and Vendor.
+`ECO-LTI-0030` An Educator **MUST** set up the LTI connection between LMS and Vendor.
 
-`LTI-040` A Vendor **MUST** offer an LTI Admin UI enabling Technical support officers from Educator to set up an LTI connection with their LMS.
+`ECO-LTI-0040` A Vendor **MUST** offer an LTI Admin UI enabling Technical support officers from Educator to set up an LTI connection with their LMS.
 {% endhint %}
 
 ### Deep linking to simulation modules or tasks
@@ -72,7 +72,7 @@ The Simulation trainer or Learner interacts with the Planner UI. The Learning ac
 This Deep Linking Response message includes the URI that Learners can use to launch the simulation module or simulation task. The URI is added to the Learning activity.
 
 {% hint style="success" %}
-`LTI-050` A Vendor **SHOULD** offer simulation modules certified as Tool for LTI Deep Linking 2.0 (DL).
+`ECO-LTI-0050` A Vendor **SHOULD** offer simulation modules certified as Tool for LTI Deep Linking 2.0 (DL).
 {% endhint %}
 
 ### Launch simulation modules or simulation tasks
@@ -86,9 +86,9 @@ The launch request is processed by the Access handler service from the Simulatio
 The Access handler launches the simulation module for the Learner. For desktop simulation modules this in practice is a redirect to the web-based learning application offering the simulation modules. For XR simulation modules this requires an [XR device handover](xr-device-handover.md).
 
 {% hint style="success" %}
-`LTI-060` A Vendor **MUST** offer simulation modules certified as Tool for LTI 1.3.
+`ECO-LTI-0060` A Vendor **MUST** offer simulation modules certified as Tool for LTI 1.3.
 
-`LTI-070` An Educator **MUST** ensure its LMS sends the following message claims as part of the launch request:
+`ECO-LTI-0070` An Educator **MUST** ensure its LMS sends the following message claims as part of the launch request:
 
 * LTI mandatory [Message type claim](https://www.imsglobal.org/spec/lti/v1p3/#message-type-claim), [LTI Version claim](https://www.imsglobal.org/spec/lti/v1p3/#lti-version-claim), [LTI Deployment ID claim](https://www.imsglobal.org/spec/lti/v1p3/#lti-deployment-id-claim), [Target Link URI](https://www.imsglobal.org/spec/lti/v1p3/#target-link-uri), and [Resource link claim](https://www.imsglobal.org/spec/lti/v1p3/#resource-link-claim).
 * LTI mandatory [User Identity claim](https://www.imsglobal.org/spec/lti/v1p3/#user-identity-claims) with only the `sub` attribute.
@@ -115,15 +115,15 @@ The diagram intentionally does not include any services involved in calculating 
 In order to send the Learning results to the LMS, the Vendor needs to receive details about the line items as part of the launch request. LTI prescribes the [Assignment and Grade service claim](https://www.imsglobal.org/spec/lti-ags/v2p0/#assignment-and-grade-service-claim) for this purpose.
 
 {% hint style="success" %}
-`LTI-090` A Vendor **SHOULD** offer simulation modules certified as Tool for LTI Assignment & Grade services 2.0.
+`ECO-LTI-0090` A Vendor **SHOULD** offer simulation modules certified as Tool for LTI Assignment & Grade services 2.0.
 
-`LTI-100` A Vendor **SHOULD** implement a caching mechanism to send learning results at a later moment when the XR simulation module is run in offline mode.
+`ECO-LTI-0100` A Vendor **SHOULD** implement a caching mechanism to send learning results at a later moment when the XR simulation module is run in offline mode.
 
-`LTI-080` An Educator **SHOULD** ensure its LMS includes the Assignment and Grade service claim in the launch request.
+`ECO-LTI-0080` An Educator **SHOULD** ensure its LMS includes the Assignment and Grade service claim in the launch request.
 {% endhint %}
 
 Not all Vendors will be able to implement LTI AGS. In order to support the use case of viewing learning results, each Vendor also offers a Report UI to Learners. In this Report UI, the Learning results from the simulation-based learning experience are shared.
 
 {% hint style="success" %}
-`LTI-110` A Vendor **MUST** offer a Report UI where Learners are able to view and download Learning results from a simulation-based learning experience.
+`ECO-LTI-0110` A Vendor **MUST** offer a Report UI where Learners are able to view and download Learning results from a simulation-based learning experience.
 {% endhint %}

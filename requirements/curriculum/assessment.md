@@ -13,9 +13,9 @@ For decisions on independent practice, data on the decisions of the Learner and 
 The quality of the assessment programme is the responsibility of the Educator. This includes the calibration of Assessors, the number and variety of assessment moments, standard setting, and the evidence needed for high-stakes decisions. The requirements in this theme concern the simulation module as an instrument.
 
 {% hint style="success" %}
-`AS-010` An Educator **SHOULD** align the use of simulation results in its assessment with the performance objectives and performance criteria of the simulation-based learning activity.
+`CUR-AS-0010` An Educator **SHOULD** align the use of simulation results in its assessment with the performance objectives and performance criteria of the simulation-based learning activity.
 
-`AS-020` A Vendor **MUST NOT** present the learning result of a simulation module as a decision on the competence of a Learner or on a level of supervision.
+`CUR-AS-0020` A Vendor **MUST NOT** present the learning result of a simulation module as a decision on the competence of a Learner or on a level of supervision.
 {% endhint %}
 
 ### Validity and transparency of measurement
@@ -23,11 +23,11 @@ The quality of the assessment programme is the responsibility of the Educator. T
 A simulation module measures only what it can record, such as the order and timing of actions and the choices made. Aspects such as communication or clinical reasoning often require observation by a person. Validity is not a property of an instrument, but of its use for a specific purpose and target group. To use learning results from simulation-based learning experiences responsibly in assessment, Educators need to know what is measured, how the learning result is derived, and for which use validity evidence is available.
 
 {% hint style="success" %}
-`AS-030` A Vendor **MUST** describe how the learning result of a simulation module is derived from the learning record data.
+`CUR-AS-0030` A Vendor **MUST** describe how the learning result of a simulation module is derived from the learning record data.
 
-`AS-040` A Vendor **SHOULD** enable the Educator to set the threshold for the learning result.
+`CUR-AS-0040` A Vendor **SHOULD** enable the Educator to set the threshold for the learning result.
 
-`AS-050` A Vendor **SHOULD** show the Learner whether a simulation task runs as practice or as assessment.
+`CUR-AS-0050` A Vendor **SHOULD** show the Learner whether a simulation task runs as practice or as assessment.
 {% endhint %}
 
 ### Observing a simulation-based learning task
@@ -35,11 +35,11 @@ A simulation module measures only what it can record, such as the order and timi
 The scaffolding level describes the support to the Learner, not who is present. At the scaffolding level unsupported, an Instructor, Facilitator or Assessor can be present without supporting the Learner. In a summative or high-stakes assessment, an Assessor observes the simulation activity.
 
 {% hint style="success" %}
-`AS-060` A Vendor **SHOULD** enable the Educator to run a simulation task at the scaffolding level unsupported.
+`CUR-AS-0060` A Vendor **SHOULD** enable the Educator to run a simulation task at the scaffolding level unsupported.
 
-`AS-070` A Vendor **SHOULD** enable the Educator to fix the scenario variables of a simulation activity, so that all Learners perform the same variant.
+`CUR-AS-0070` A Vendor **SHOULD** enable the Educator to fix the scenario variables of a simulation activity, so that all Learners perform the same variant.
 
-`AS-080` A Vendor **SHOULD** provide an observation instrument for the Assessor, related to the performance criteria that are assessed by observation of a person.
+`CUR-AS-0080` A Vendor **SHOULD** provide an observation instrument for the Assessor, related to the performance criteria that are assessed by observation of a person.
 
-`AS-090` A Vendor **SHOULD** retain the learning record data underlying a learning result, so that the Learner and the Assessor can review it.
+`CUR-AS-0090` A Vendor **SHOULD** retain the learning record data underlying a learning result, so that the Learner and the Assessor can review it.
 {% endhint %}
