@@ -40,10 +40,8 @@ Learning record data is only meaningful when it answers a question about learnin
 * **Assessment:** evidence for the assessment of Learners (see [Assessment](assessment.md)).
 * **Evaluation:** insight into whether a simulation-based learning activity achieves its intended effect (see [Curriculum alignment](curriculum-alignment.md), [Evaluation and improvement](curriculum-alignment.md#step-4.-evaluation-and-improvement)).
 
-#### LA-010 <a href="#la-010" id="la-010"></a>
-
 {% hint style="success" %}
-An Educator **SHOULD** determine for which purposes learning record data of a simulation-based learning experience is used: feedback to the Learner, monitoring progress, assessment and/or evaluation.
+`LA-010` An Educator **SHOULD** determine for which purposes learning record data of a simulation-based learning experience is used: feedback to the Learner, monitoring progress, assessment and/or evaluation.
 {% endhint %}
 
 ### Breakdown of simulation module into a hierarchy of activities
@@ -91,68 +89,42 @@ Each simulation-based learning experience requires a different level of capturin
 
 An ActivityStatement includes one of the activity levels from the hierarchy in the object attribute. In case it is a middle or low level, the parent activity is included in the context. The statement is about a certain Learner. Therefore the ActivityStatement includes this Learner in the Actor attribute. Educators want to track statements for each learning experience. Therefore, a unique reference to the learning experience is added into the context of the statement. The learning experience refers to a learning activity enabling the Educator to aggregate learning records from all learning experiences.
 
-#### LA-020 <a href="#la-020" id="la-020"></a>
-
 {% hint style="success" %}
-A Simulation module **SHOULD** generate progress statements about simulation modules and simulation tasks.
-{% endhint %}
+`LA-020` A Simulation module **SHOULD** generate progress statements about simulation modules and simulation tasks.
 
-#### LA-030 <a href="#la-030" id="la-030"></a>
+`LA-030` A Simulation module **SHOULD** generate result statements at the level of performance objectives for part-task practice.
 
-{% hint style="success" %}
-A Simulation module **SHOULD** generate result statements at the level of performance objectives for part-task practice.
-{% endhint %}
-
-#### LA-040 <a href="#la-040" id="la-040"></a>
-
-{% hint style="success" %}
-A Simulation module **SHOULD** generate result statements at the level of performance objectives and key decision moments for whole-task practice.
+`LA-040` A Simulation module **SHOULD** generate result statements at the level of performance objectives and key decision moments for whole-task practice.
 {% endhint %}
 
 A result can only be interpreted together with the circumstances in which it was achieved. A result with support differs from a result without support, and practice data differs from assessment data. Therefore, the context of a result statement includes these circumstances.
 
-#### LA-050 <a href="#la-050" id="la-050"></a>
-
 {% hint style="success" %}
-A Simulation module **SHOULD** include in the context of each result statement the complexity level and the scaffolding level at which the Learner performed the simulation task, whether the task ran as practice or as assessment where the Educator has set this, the version of the simulation module, and, for simulation modules performed by multiple Learners, the role of the Learner.
+`LA-050` A Simulation module **SHOULD** include in the context of each result statement the complexity level and the scaffolding level at which the Learner performed the simulation task, whether the task ran as practice or as assessment where the Educator has set this, the version of the simulation module, and, for simulation modules performed by multiple Learners, the role of the Learner.
 {% endhint %}
 
 A result statement describes the performance of the Learner in a simulation task, measured against its performance criteria: whether each performance criterion was met or not met, a score where applicable, the duration in relation to the time standard, and the decision at each key decision moment. A result statement is not a judgement on the competence of the Learner or on a level of supervision; such decisions are made by the Educator and in the workplace (see [Assessment](assessment.md)).
 
-#### LA-060 <a href="#la-060" id="la-060"></a>
-
 {% hint style="success" %}
-A Simulation module **MUST NOT** include in a statement a judgement on the competence of the Learner or on a level of supervision.
+`LA-060` A Simulation module **MUST NOT** include in a statement a judgement on the competence of the Learner or on a level of supervision.
 {% endhint %}
 
 ### Generate feedback statements about Learners
 
 The diagram also includes an ActorStatement. This statement does not have an activity as object but refers to a Learner. The ActorStatement allows Vendors to send different kind of feedback data to the Learning Record Store of the Educator. The actor sending the feedback is in the example above a Simulation trainer. The ActorStatement is also used for observations of an Assessor, if the simulation module provides an observation instrument (see [Assessment](assessment.md)).
 
-#### LA-070 <a href="#la-070" id="la-070"></a>
-
 {% hint style="success" %}
-A Simulation module **SHOULD** generate feedback statements for the given feedback by the Simulation trainer.
-{% endhint %}
+`LA-070` A Simulation module **SHOULD** generate feedback statements for the given feedback by the Simulation trainer.
 
-#### LA-080 <a href="#la-080" id="la-080"></a>
+`LA-080` A Simulation module **MAY** include in a feedback statement the simulation task to which the feedback relates, when the feedback is given on a specific simulation task.
 
-{% hint style="success" %}
-A Simulation module **MAY** include in a feedback statement the simulation task to which the feedback relates, when the feedback is given on a specific simulation task.
-{% endhint %}
-
-#### LA-090 <a href="#la-090" id="la-090"></a>
-
-{% hint style="success" %}
-A Simulation module that provides an observation instrument **SHOULD** generate statements for the observations of the Assessor, related to the performance objectives of the simulation task.
+`LA-090` A Simulation module that provides an observation instrument **SHOULD** generate statements for the observations of the Assessor, related to the performance objectives of the simulation task.
 {% endhint %}
 
 ### Access to learning record data
 
 Who may view which learning record data depends on how the Educator uses a simulation-based learning activity, for example as practice or as assessment. Learners benefit from access to their own data, for example to discuss their progress with a Supervisor or to include it in their portfolio.
 
-#### LA-100 <a href="#la-100" id="la-100"></a>
-
 {% hint style="success" %}
-Both Parties **SHOULD** enable a Learner to view and export their own learning record data.
+`LA-100` Both Parties **SHOULD** enable a Learner to view and export their own learning record data.
 {% endhint %}
