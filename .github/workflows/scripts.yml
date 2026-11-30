@@ -1,0 +1,47 @@
+# Tests, type-checks and lints the Python scripts in scripts/.
+# The tests build their own SoR in a temporary directory,
+# so changes to the requirement pages do not need this workflow.
+name: Scripts
+
+on:
+  # Changes to the scripts on main, including direct commits that skip a pull request.
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/scripts.yml"
+  # Pull requests into any branch that change the scripts.
+  pull_request:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/scripts.yml"
+  # The "Run workflow" button in the Actions tab (or `gh workflow run scripts.yml`).
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # Runs pytest, pyrefly (strict config in scripts/pyrefly.toml) and ruff (scripts/ruff.toml).
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          python-version: "3.14"
+
+      - name: Run the tests
+        run: uv run --with pytest pytest scripts/
+
+      # Pinned: the error kind names in pyrefly.toml differ between pyrefly versions.
+      - name: Type-check
+        working-directory: scripts
+        run: uvx --with pytest pyrefly@1.0.0 check
+
+      # Pinned: new ruff releases add lint rules that can fail unchanged code.
+      - name: Lint
+        run: |
+          uvx ruff@0.17.6 check scripts/
+          uvx ruff@0.17.6 format --check scripts/

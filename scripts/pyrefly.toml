@@ -1,0 +1,25 @@
+# Strictest checking: the strict preset (the strictest one pyrefly 1.0 has)
+# plus the error kinds it can leave off.
+preset = "strict"
+python-version = "3.14"
+project-includes = ["*.py"]
+
+[errors]
+deprecated = "error"
+implicit-abstract-class = "error"
+implicit-any = "error"
+implicit-import = "error"
+implicitly-defined-attribute = "error"
+missing-override-decorator = "error"
+non-exhaustive-match = "error"
+redundant-cast = "error"
+redundant-condition = "error"
+unannotated-attribute = "error"
+unannotated-parameter = "error"
+unannotated-return = "error"
+unnecessary-comparison = "error"
+unnecessary-type-conversion = "error"
+unreachable = "error"
+untyped-import = "error"
+unused-coroutine = "error"
+unused-ignore = "error"
