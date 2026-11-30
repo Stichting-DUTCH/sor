@@ -30,7 +30,7 @@ Tutorials and cues help users understand how to operate simulation modules effec
 Users need to familiarise themselves with controls and locomotion before entering the actual simulation experience. A tutorial can be offered as an orientation-based practice.
 
 {% hint style="success" %}
-A Vendor **MUST** have a tutorial explaining interaction affordances of a simulation module.
+`UX-TC-0010` A Vendor **MUST** have a tutorial explaining interaction affordances of a simulation module.
 {% endhint %}
 
 {% hint style="warning" icon="star" %}
@@ -68,9 +68,9 @@ The scaffolding levels and the related requirements are described as part of sim
 {% endhint %}
 
 {% hint style="success" %}
-A Simulation module **MUST** offer additional guidance during the session (e.g. via help menus, tool tips, or wrist-mounted VR help), unless the simulation task runs at the scaffolding level _Unsupported_.
+`UX-TC-0020` A Simulation module **MUST** offer additional guidance during the session (e.g. via help menus, tool tips, or wrist-mounted VR help), unless the simulation task runs at the scaffolding level _Unsupported_.
 
-A Simulation module **SHOULD** include cues to guide a Learner.
+`UX-TC-0030` A Simulation module **SHOULD** include cues to guide a Learner.
 {% endhint %}
 
 {% hint style="warning" icon="star" %}

@@ -26,7 +26,7 @@ layout:
 Simulation modules require a certain level of physical and technological infrastructure within the training facilities to function properly and run smoothly.
 
 {% hint style="success" %}
-An XR simulation module **MUST** run smoothly under the specified conditions for the physical room, network connectivity, and the computer or XR devices with a latency of < 20 ms and no tracking drift.
+`OPS-TF-0010` An XR simulation module **MUST** run smoothly under the specified conditions for the physical room, network connectivity, and the computer or XR devices with a latency of < 20 ms and no tracking drift.
 {% endhint %}
 
 {% hint style="info" %}
@@ -58,24 +58,24 @@ Simulation-based learning activities require a safe, dedicated, and prepared roo
 <table><thead><tr><th width="150.48046875">Size</th><th>Home</th><th>Small</th><th>Medium</th><th>Large</th></tr></thead><tbody><tr><td>Capacity</td><td>1 Learner</td><td>2 Learners</td><td>4 Learners</td><td>8+ Learners</td></tr><tr><td>Playground area dimensions</td><td>1m x 1m</td><td>3m x 3m</td><td>6m x 8m</td><td>10m x 15m</td></tr></tbody></table>
 
 {% hint style="success" %}
-An Educator **MUST** provide a safe, dedicated, and prepared room:
+`OPS-TF-0020` An Educator **MUST** provide a safe, dedicated, and prepared room:
 
-* A Room **MUST** include a dedicated physical playground area.
-* A Room **MUST** have a tracking floor within the physical playground with a:
+* `OPS-TF-0030` A Room **MUST** include a dedicated physical playground area.
+* `OPS-TF-0040` A Room **MUST** have a tracking floor within the physical playground with a:
   * High-contrast pattern (e.g. Voronoi or Cyber Camo);
   * Matte finish to prevent reflections; and,
   * Tactile texture around the boundaries (e.g. from tracking floor to rubber mat) to provide Learners with a physical warning that they are entering the buffer zone.
-* A Room **MUST** include a buffer zone (free from walls, furniture, or spectators) around the physical playground area.
-* A Room **MUST NOT** have direct sunlight. Sunlight contains infrared radiation that interferes with the tracking sensors.
-* A Room **MUST NOT** have reflections. Mirrors and large glass walls have to be covered or fitted with matte film.
-* A Room **MUST** have climate control, including ventilation and adjustable temperature, to accommodate physically demanding simulations and prevent VR hardware from overheating.
-* A Room **MUST** have a physical playground area of the required size (small, medium, or large).
+* `OPS-TF-0050` A Room **MUST** include a buffer zone (free from walls, furniture, or spectators) around the physical playground area.
+* `OPS-TF-0060` A Room **MUST NOT** have direct sunlight. Sunlight contains infrared radiation that interferes with the tracking sensors.
+* `OPS-TF-0070` A Room **MUST NOT** have reflections. Mirrors and large glass walls have to be covered or fitted with matte film.
+* `OPS-TF-0080` A Room **MUST** have climate control, including ventilation and adjustable temperature, to accommodate physically demanding simulations and prevent VR hardware from overheating.
+* `OPS-TF-0090` A Room **MUST** have a physical playground area of the required size (small, medium, or large).
 {% endhint %}
 
 The playground sizes also apply to the simulation-based learning experience within the XR simulation module.
 
 {% hint style="success" %}
-An XR simulation module **MUST** have a digital playground area of the required size (home, small, medium, or large).
+`OPS-TF-0100` An XR simulation module **MUST** have a digital playground area of the required size (home, small, medium, or large).
 {% endhint %}
 
 ### Network connectivity
@@ -87,18 +87,18 @@ Hospital networks typically enforce strict security configurations, which can li
 {% hint style="success" %}
 **Size: Home**
 
-* An Educator **SHOULD** advise Learners to use a WiFi 6 router.
+* `OPS-TF-0110` An Educator **SHOULD** advise Learners to use a WiFi 6 router.
 
 **Size: Small**
 
-* An Educator **SHOULD** use a dedicated WiFi 7 network.
-* An Educator **SHOULD** use 10GbE (10 Gigabit Ethernet) for PCVR to connect to the dedicated WiFi 7 network.
+* `OPS-TF-0120` An Educator **SHOULD** use a dedicated WiFi 7 network.
+* `OPS-TF-0130` An Educator **SHOULD** use 10GbE (10 Gigabit Ethernet) for PCVR to connect to the dedicated WiFi 7 network.
 
 **Size: Medium and Large**
 
-* An Educator **SHOULD** use a dedicated WiFi 7 network, only accessible for VR and related devices. This can be done by MAC filtering or an own SSID. It SHOULD NOT be accessible to not related devices (e.g. laptops and phones).
-* An Educator **SHOULD** use 10GbE (10 Gigabit Ethernet) for PCVR to connect to the dedicated WiFi 7 network.
-* An Educator **SHOULD** mount access points at a minimum height of 2.5 metres, directly above or along the perimeter of the playground area, with a clear line of sight to the user.
+* `OPS-TF-0140` An Educator **SHOULD** use a dedicated WiFi 7 network, only accessible for VR and related devices. This can be done by MAC filtering or an own SSID. It SHOULD NOT be accessible to not related devices (e.g. laptops and phones).
+* `OPS-TF-0150` An Educator **SHOULD** use 10GbE (10 Gigabit Ethernet) for PCVR to connect to the dedicated WiFi 7 network.
+* `OPS-TF-0160` An Educator **SHOULD** mount access points at a minimum height of 2.5 metres, directly above or along the perimeter of the playground area, with a clear line of sight to the user.
 {% endhint %}
 
 {% hint style="warning" icon="star" %}
@@ -131,11 +131,11 @@ The following guidelines are based on a track record in setting up network conne
 XR simulation modules require a dedicated XR device.&#x20;
 
 {% hint style="success" %}
-An Educator **MUST** provide dedicated and clean XR devices.
+`OPS-TF-0170` An Educator **MUST** provide dedicated and clean XR devices.
 
-An Educator **MUST** install all XR simulation modules and their required updates on XR devices.
+`OPS-TF-0180` An Educator **MUST** install all XR simulation modules and their required updates on XR devices.
 
-An Educator **SHOULD** manage XR devices with an XR Device Management solution for XR devices.
+`OPS-TF-0190` An Educator **SHOULD** manage XR devices with an XR Device Management solution for XR devices.
 {% endhint %}
 
 {% hint style="warning" icon="star" %}
@@ -159,13 +159,13 @@ In selecting XR devices, an Educator should consider the following options:
 XR simulation modules relying on a PCVR require a dedicated computer:
 
 {% hint style="success" %}
-An Educator **MUST** provide a dedicated computer that is not used for any other tasks during the simulation.
+`OPS-TF-0200` An Educator **MUST** provide a dedicated computer that is not used for any other tasks during the simulation.
 
-An Educator **MUST** provide a dedicated computer capable of running the simulation at 72 Hz or 90 Hz, depending on the XR device, without frame drops.
+`OPS-TF-0210` An Educator **MUST** provide a dedicated computer capable of running the simulation at 72 Hz or 90 Hz, depending on the XR device, without frame drops.
 {% endhint %}
 
 Physical and AR simulation-based learning experiences may require a manikin or part-task trainer.
 
 {% hint style="success" %}
-An Educator **MUST** provide the manikins or part-task trainers that the simulation-based learning activity requires.
+`OPS-TF-0220` An Educator **MUST** provide the manikins or part-task trainers that the simulation-based learning activity requires.
 {% endhint %}

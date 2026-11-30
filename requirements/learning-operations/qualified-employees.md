@@ -43,9 +43,9 @@ The above description does not imply that a single person or a single function s
 {% endhint %}
 
 {% hint style="success" %}
-An Educator **MUST** ensure that qualified employees fulfil the required roles for their simulation-based learning experiences.
+`OPS-EMP-0010` An Educator **MUST** ensure that qualified employees fulfil the required roles for their simulation-based learning experiences.
 
-An Educator **SHOULD** organise qualified employees in the role of Learning process coordinator to support Learners in their learning pathways.
+`OPS-EMP-0020` An Educator **SHOULD** organise qualified employees in the role of Learning process coordinator to support Learners in their learning pathways.
 {% endhint %}
 
 ### Competencies for Simulation trainers
@@ -58,7 +58,7 @@ Simulation trainers play an important role in guiding simulation-based learning 
 4. **Simulation modality competencies:** each modality (e.g. manikins, part-task trainers, simulated patients, desktop simulation modules, and XR simulation modules) requires different technical skills. Trainers need to be familiar and experienced in handling these modalities.
 
 {% hint style="success" %}
-An Educator **MUST** ensure Simulation trainers are qualified to guide simulation-based learning experiences.
+`OPS-EMP-0030` An Educator **MUST** ensure Simulation trainers are qualified to guide simulation-based learning experiences.
 {% endhint %}
 
 {% hint style="warning" icon="star" %}
@@ -85,11 +85,11 @@ EuSim also offers training programmes for Facilitator competencies. DUTCH Facult
 Immersive simulation-based learning experiences introduce risks that must be taken into account in the design and delivery of the experience. Not all Learners experience an immersive environment the same way. Individual differences in physiology, perception, and cognition can influence whether a given experience supports learning or undermines it. Effective learning requires structured preparation beforehand and facilitated debriefing afterwards, particularly when experiences provoke strong emotional responses.
 
 {% hint style="success" %}
-A Simulation trainer **MUST** offer a Learner the possibility to exit any immersive experience in a controlled manner.
+`OPS-EMP-0040` A Simulation trainer **MUST** offer a Learner the possibility to exit any immersive experience in a controlled manner.
 
-A Simulation trainer **SHOULD** provide prebriefing and a facilitated debriefing for simulation-based learning experiences that may provoke strong emotional responses.
+`OPS-EMP-0050` A Simulation trainer **SHOULD** provide prebriefing and a facilitated debriefing for simulation-based learning experiences that may provoke strong emotional responses.
 
-A Simulation trainer **SHOULD** log adverse events (e.g. simulator sickness and strong emotional responses) experienced by Learners.
+`OPS-EMP-0060` A Simulation trainer **SHOULD** log adverse events (e.g. simulator sickness and strong emotional responses) experienced by Learners.
 
-An Educator **SHOULD** inform the Vendor in case of adverse events.
+`OPS-EMP-0070` An Educator **SHOULD** inform the Vendor in case of adverse events.
 {% endhint %}
