@@ -49,8 +49,9 @@ jobs:
         with:
           python-version: "3.14"
 
+      # --github reports label problems as error annotations on the commit.
       - name: Generate the appendix
-        run: python scripts/requirements_appendix.py
+        run: python scripts/requirements_appendix.py --github
 
       # Pushes made with GITHUB_TOKEN do not trigger workflows, so this does not loop.
       # 41898282 is the account ID of github-actions[bot], so GitHub links the commit to it.
@@ -79,5 +80,7 @@ jobs:
         with:
           python-version: "3.14"
 
+      # --github reports label problems as error annotations,
+      # shown on the changed lines in the pull request's "Files changed" tab.
       - name: Check the requirement labels
-        run: python scripts/requirements_appendix.py --validate
+        run: python scripts/requirements_appendix.py --validate --github

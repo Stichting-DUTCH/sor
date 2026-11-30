@@ -13,7 +13,9 @@ from requirements_appendix import (
     Heading,
     Label,
     ListItem,
+    Problem,
     Text,
+    annotation,
     classify,
     main,
     make_requirement,
@@ -131,7 +133,7 @@ def sor(tmp_path: Path) -> Path:
 
 
 def problems_for(root: Path) -> list[str]:
-    return problems(read_chapters(root))
+    return [str(problem) for problem in problems(read_chapters(root))]
 
 
 # Classification
@@ -368,6 +370,35 @@ def test_problems_ignores_keywords_outside_success_boxes(tmp_path: Path) -> None
     assert problems_for(root) == []
 
 
+def test_annotation_has_file_and_line() -> None:
+    problem = Problem("label outside a success box", "requirements/curriculum/assessment.md", 7)
+    assert annotation(problem) == (
+        "::error file=requirements/curriculum/assessment.md,line=7::"
+        "requirements/curriculum/assessment.md:7: label outside a success box"
+    )
+
+
+def test_annotation_has_file_only() -> None:
+    problem = Problem("more than one label prefix: CUR-AS, CUR-AX", "requirements/curriculum/assessment.md")
+    assert annotation(problem) == (
+        "::error file=requirements/curriculum/assessment.md::"
+        "requirements/curriculum/assessment.md: more than one label prefix: CUR-AS, CUR-AX"
+    )
+
+
+def test_annotation_without_location() -> None:
+    assert annotation(Problem("chapter 'Curriculum' uses more than one chapter code: CUR, OPS")) == (
+        "::error::chapter 'Curriculum' uses more than one chapter code: CUR, OPS"
+    )
+
+
+def test_annotation_escapes_special_characters() -> None:
+    assert (
+        annotation(Problem("100%\ndone", "a,b:c.md", 1))
+        == "::error file=a%2Cb%3Ac.md,line=1::a,b:c.md:1: 100%25%0Adone"
+    )
+
+
 # Command line
 
 
@@ -387,3 +418,15 @@ def test_main_fails_without_writing_on_problems(tmp_path: Path) -> None:
     root = write_sor(tmp_path, {"curriculum/assessment.md": ASSESSMENT.replace("CUR-AS-0020", "CUR-AS-0010")})
     assert main(["--root", str(root)]) == 1
     assert not (root / OUTPUT).exists()
+
+
+def test_main_github_reports_annotations(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    root = write_sor(tmp_path, {"curriculum/assessment.md": ASSESSMENT.replace("`CUR-AS-0020` ", "")})
+    assert main(["--root", str(root), "--validate", "--github"]) == 1
+    assert capsys.readouterr().err.splitlines() == [
+        (
+            "::error file=requirements/curriculum/assessment.md,line=10::"
+            "requirements/curriculum/assessment.md:10: requirement without a label (next free label is `CUR-AS-0020`)"
+        ),
+        "1 problem(s) found",
+    ]
