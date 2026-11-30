@@ -38,11 +38,11 @@ xAPI requires an initial setup between Educator and Vendor. In the diagram this 
 In this process all relevant authentication credentials are exchanged. The Technical support officer from an Educator registers all required credentials via the xAPI admin UI of the Simulation module Controller from the Vendor.
 
 {% hint style="success" %}
-`XAPI-010` An Educator **SHOULD** use a an LRS certified for xAPI 2.0.
+`ECO-XAPI-0010` An Educator **SHOULD** use a an LRS certified for xAPI 2.0.
 
-`XAPI-020` An Educator **SHOULD** set up the xAPI Statement API connection between Educator and Vendor.
+`ECO-XAPI-0020` An Educator **SHOULD** set up the xAPI Statement API connection between Educator and Vendor.
 
-`XAPI-030` A Vendor **SHOULD** offer an xAPI Admin UI enabling Technical support officers from Educator to set up an xAPI Statement API connection with their LRS.
+`ECO-XAPI-0030` A Vendor **SHOULD** offer an xAPI Admin UI enabling Technical support officers from Educator to set up an xAPI Statement API connection with their LRS.
 {% endhint %}
 
 A Vendor needs to have the details about the LRS to be able to send xAPI statements about a simulation-based learning experience from a Learner to the LRS.
@@ -50,9 +50,9 @@ A Vendor needs to have the details about the LRS to be able to send xAPI stateme
 {% include "../../.gitbook/includes/wip-analytics-endpoint-ser....md" %}
 
 {% hint style="success" %}
-`XAPI-050` An Educator **SHOULD** share `endpoint_url`, `token_url`, and `scopes` out-of-band during the initial setup between Vendor and Educator.
+`ECO-XAPI-0050` An Educator **SHOULD** share `endpoint_url`, `token_url`, and `scopes` out-of-band during the initial setup between Vendor and Educator.
 
-`XAPI-060` An Educator **MAY** ensure its LMS includes the Analytics endpoint claim as a [Vendor specific extension claim](https://www.imsglobal.org/spec/lti/v1p3/#vendor-specific-extension-claims) in the launch request.
+`ECO-XAPI-0060` An Educator **MAY** ensure its LMS includes the Analytics endpoint claim as a [Vendor specific extension claim](https://www.imsglobal.org/spec/lti/v1p3/#vendor-specific-extension-claims) in the launch request.
 {% endhint %}
 
 ### Send xAPI statements about a simulation-based learning experience to the LRS
@@ -74,11 +74,11 @@ The Learner enters the simulation module and starts learning. The simulation mod
 {% include "../../.gitbook/includes/work-in-progress-dutch-xap....md" %}
 
 {% hint style="success" %}
-`XAPI-070` A Vendor **SHOULD** offer simulation modules certified for xAPI 2.0.
+`ECO-XAPI-0070` A Vendor **SHOULD** offer simulation modules certified for xAPI 2.0.
 
-`XAPI-080` A Vendor **SHOULD** send xAPI statements according to the requirements set in the [Learning analytics](../curriculum/learning-analytics.md#generate-progress-and-result-statements-about-activities) section.
+`ECO-XAPI-0080` A Vendor **SHOULD** send xAPI statements according to the requirements set in the [Learning analytics](../curriculum/learning-analytics.md#generate-progress-and-result-statements-about-activities) section.
 
-`XAPI-040` A Vendor **SHOULD** implement a caching mechanism to send statements at a later moment when the XR simulation module is run in offline mode.
+`ECO-XAPI-0040` A Vendor **SHOULD** implement a caching mechanism to send statements at a later moment when the XR simulation module is run in offline mode.
 {% endhint %}
 
 ### Analyse and evaluate learning records

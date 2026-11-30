@@ -44,11 +44,11 @@ For Vendors offering a limited number of simulation modules a simple XML file ed
 {% endhint %}
 
 {% hint style="success" %}
-`TCC-010` A Vendor **MUST** offer metadata about their simulation modules in a validated Thin Common Cartridge 1.3 XML format.
+`ECO-TCC-0010` A Vendor **MUST** offer metadata about their simulation modules in a validated Thin Common Cartridge 1.3 XML format.
 
-`TCC-020` A Vendor **MUST** include all simulation modules as [Learning Tools Interoperability (LTI) Content Type](https://www.imsglobal.org/cc/ccv1p3/imscc_Implementation-v1p3.html#toc-45).
+`ECO-TCC-0020` A Vendor **MUST** include all simulation modules as [Learning Tools Interoperability (LTI) Content Type](https://www.imsglobal.org/cc/ccv1p3/imscc_Implementation-v1p3.html#toc-45).
 
-`TCC-030` A Vendor **SHOULD** include all simulation tasks as [Learning Tools Interoperability (LTI) Content Type](https://www.imsglobal.org/cc/ccv1p3/imscc_Implementation-v1p3.html#toc-45).
+`ECO-TCC-0030` A Vendor **SHOULD** include all simulation tasks as [Learning Tools Interoperability (LTI) Content Type](https://www.imsglobal.org/cc/ccv1p3/imscc_Implementation-v1p3.html#toc-45).
 {% endhint %}
 
 {% hint style="warning" icon="star" %}
@@ -66,7 +66,7 @@ A Learning material coordinator is assigned the task to import the metadata into
 After importing the metadata, an Educator can use this data to explore and compare simulation modules or to include simulation modules into the design of courses and/or learning activities.
 
 {% hint style="success" %}
-`TCC-040` An Educator **MUST** ensure its applications are able to import Thin Common Cartridge 1.3 XML files to import simulation module metadata.
+`ECO-TCC-0040` An Educator **MUST** ensure its applications are able to import Thin Common Cartridge 1.3 XML files to import simulation module metadata.
 {% endhint %}
 
 ### Mandatory and optional simulation module metadata
