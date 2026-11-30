@@ -14,6 +14,9 @@ Usage:
     python scripts/requirements_appendix.py             # write appendices/requirements.md
     python scripts/requirements_appendix.py --check     # fail if out of date or a check fails
     python scripts/requirements_appendix.py --validate  # only run the checks
+
+Add `--github` in GitHub Actions to report problems as error annotations,
+which GitHub shows on the changed lines of a pull request.
 """
 
 import argparse
@@ -25,6 +28,7 @@ from collections.abc import Iterable, Iterator, Sequence
 from dataclasses import dataclass, replace
 from itertools import accumulate, dropwhile, groupby, islice, takewhile
 from pathlib import Path
+from typing import override
 from urllib.parse import unquote
 
 OUTPUT = "appendices/requirements.md"
@@ -181,7 +185,18 @@ class Chapter:
     pages: tuple[Page, ...]
 
 
-type Problem = str
+@dataclass(frozen=True, slots=True)
+class Problem:
+    """A failed check, with the page and line it is about when there is one."""
+
+    message: str
+    path: str | None = None
+    line: int | None = None
+
+    @override
+    def __str__(self) -> str:
+        location = ":".join(str(part) for part in (self.path, self.line) if part is not None)
+        return f"{location}: {self.message}" if location else self.message
 
 
 # Parsing
@@ -384,11 +399,11 @@ def line_problems(page: Page) -> Iterator[Problem]:
     for line in page.lines:
         match line.kind:
             case Label() if line.box != "success":
-                yield f"{page.path}:{line.number}: label outside a success box"
+                yield Problem("label outside a success box", page.path, line.number)
             case Label() | Heading() | BoxStart() | BoxEnd():
                 pass
             case ListItem(text=text) | Text(text=text) if line.box == "success" and KEYWORD.search(text):
-                yield f"{page.path}:{line.number}: requirement without a label ({next_free(page)})"
+                yield Problem(f"requirement without a label ({next_free(page)})", page.path, line.number)
             case _:
                 pass
 
@@ -401,18 +416,22 @@ def page_problems(pages: Sequence[Page]) -> Iterator[Problem]:
     """Report duplicate labels and label prefixes that do not match one page each."""
     all_requirements = [(page, requirement) for page in pages for requirement in page.requirements]
     yield from (
-        f"{page.path}:{requirement.line}: label `{requirement.label}` is used more than once"
+        Problem(f"label `{requirement.label}` is used more than once", page.path, requirement.line)
         for label in duplicates(requirement.label for _, requirement in all_requirements)
         for page, requirement in all_requirements
         if requirement.label == label
     )
     prefixes = {page.path: sorted({requirement.prefix for requirement in page.requirements}) for page in pages}
     yield from (
-        f"{path}: more than one label prefix: {', '.join(found)}" for path, found in prefixes.items() if len(found) > 1
+        Problem(f"more than one label prefix: {', '.join(found)}", path)
+        for path, found in prefixes.items()
+        if len(found) > 1
     )
     yield from (
-        f"label prefix `{prefix}` is used on more than one page: "
-        + ", ".join(path for path, found in prefixes.items() if prefix in found)
+        Problem(
+            f"label prefix `{prefix}` is used on more than one page: "
+            + ", ".join(path for path, found in prefixes.items() if prefix in found)
+        )
         for prefix in duplicates(prefix for found in prefixes.values() for prefix in found)
     )
 
@@ -421,7 +440,7 @@ def chapter_problems(chapter: Chapter) -> Iterator[Problem]:
     """Report pages of one chapter that use different chapter codes."""
     codes = sorted({requirement.chapter_code for page in chapter.pages for requirement in page.requirements})
     if len(codes) > 1:
-        yield f"chapter {chapter.title!r} uses more than one chapter code: {', '.join(codes)}"
+        yield Problem(f"chapter {chapter.title!r} uses more than one chapter code: {', '.join(codes)}")
 
 
 def problems(chapters: Sequence[Chapter]) -> list[Problem]:
@@ -431,6 +450,20 @@ def problems(chapters: Sequence[Chapter]) -> list[Problem]:
         *page_problems(pages),
         *(problem for chapter in chapters for problem in chapter_problems(chapter)),
     ]
+
+
+def annotation(problem: Problem) -> str:
+    """Format a problem as a GitHub Actions error annotation.
+
+    The message keeps the location, so the job log still shows where the problem is.
+    """
+    escaped = str(problem).replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+    properties = ",".join(
+        f"{key}={str(value).replace('%', '%25').replace(':', '%3A').replace(',', '%2C')}"
+        for key, value in (("file", problem.path), ("line", problem.line))
+        if value is not None
+    )
+    return f"::error {properties}::{escaped}" if properties else f"::error::{escaped}"
 
 
 # Rendering
@@ -481,13 +514,15 @@ def main(argv: Sequence[str] | None = None) -> int:
         "--check", action="store_true", help="write nothing; fail if the appendix is out of date or a check fails"
     )
     mode.add_argument("--validate", action="store_true", help="write nothing; fail if a check fails")
+    parser.add_argument("--github", action="store_true", help="report problems as GitHub Actions error annotations")
     args = parser.parse_args(argv)
     root: Path = args.root
     output = root / OUTPUT
 
     chapters = read_chapters(root)
     if found := problems(chapters):
-        print(*found, f"{len(found)} problem(s) found", sep="\n", file=sys.stderr)
+        lines = [annotation(problem) if args.github else str(problem) for problem in found]
+        print(*lines, f"{len(found)} problem(s) found", sep="\n", file=sys.stderr)
         return 1
     if args.validate:
         print("no problems found")
