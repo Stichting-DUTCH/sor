@@ -38,11 +38,11 @@ This section describes the contribution guidelines for this SoR.
   * **Use capitals for parties:** the SoR includes requirements for different parties. Each parties is referenced with a capital, such as Vendor and Educator.
   * **Entity definition:** an \[Entity] can be one of the parties, Vendor or Educator, or any other entity such as Simulation module, a Room or a Simulation trainer.
 * **Distinguish normative from informative content:** clearly differentiate requirements from rationale, guidance, notes and examples.
-* **Label each requirement:** each requirement has its own green box, with a heading above the box holding its label, such as TCC-010. The label heading holds an anchor, so a link such as `thin-common-cartridge#tcc-010` opens the page at that requirement.
+* **Label each requirement:** requirements that belong together share one green box. Each requirement in the box starts with its label as inline code, such as `TCC-010`. To link to a requirement, link to the section that holds its box, such as `thin-common-cartridge#register-and-update-simulation-module-metadata`.
   * **Prefix per page:** TCC (Thin Common Cartridge), LTI (Learning Tools Interoperability), XAPI (Experience API), XR (XR device handover), SMD (Simulation module design), LA (Learning analytics), AS (Assessment) and CA (Curriculum alignment). A new page with requirements gets its own prefix.
   * **Number in steps of 10:** labels are numbered 010, 020, 030 and so on. A new requirement takes a free number between the labels of the requirements it belongs with, such as TCC-015, or the next step of 10 at the end of the page.
   * **Never reuse a label:** a label stays with its requirement when the requirement moves. The label of a removed requirement is not used again. The order of the labels therefore does not have to follow the order of the page.
-  * **Label syntax:** in the GitBook editor, put a heading 3 holding only the label directly above the green box, outside it; its anchor is then the label in lower case. In Markdown this is `#### TCC-010 <a href="#tcc-010" id="tcc-010"></a>` followed by the hint. Keep the label heading outside the box: GitBook gives headings inside a hint no anchor, so links to them do not work.
+  * **Label syntax:** in the GitBook editor, type the label as inline code at the start of the requirement, followed by a space. In Markdown this is `` `TCC-010` A Vendor **MUST** offer ... ``. A bullet that holds a requirement gets the label after the bullet marker. A bullet list that only completes the requirement above it, without a key word of its own, gets no label.
 
 This is a normal text.
 
