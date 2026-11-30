@@ -32,9 +32,9 @@ Each whole-task practice and each part-task practice is directed at performance 
 To fit a simulation module into a course, an Educator needs to know which parts of the curriculum framework it addresses, for whom, and at which entry level.
 
 {% hint style="success" %}
-`CUR-SD-0010` A Vendor **MUST** state the EPA activities or cross-EPA learning activities that each simulation module addresses.
+`CUR-SMD-0010` A Vendor **MUST** state the EPA activities or cross-EPA learning activities that each simulation module addresses.
 
-`CUR-SD-0020` A Vendor **SHOULD** state the performance objectives of each whole-task practice and each part-task practice as observable behaviour of the Learner.
+`CUR-SMD-0020` A Vendor **SHOULD** state the performance objectives of each whole-task practice and each part-task practice as observable behaviour of the Learner.
 {% endhint %}
 
 ### Simulation module and script
@@ -42,9 +42,9 @@ To fit a simulation module into a course, an Educator needs to know which parts 
 A simulation module consists of simulation tasks: whole-task practice, part-task practice and orientation-based practice. The Script is the content-related and technical elaboration of a simulation task. For a part-task practice, the Script describes the procedure to be practised. For a manikin or a simulated patient, the Script includes the instructions on what is triggered when. The guide for the Simulation trainer translates the Script into what the Simulation trainer needs to prepare, guide and debrief a simulation task. For a simulation task with adjustable scenario variables, the guide describes the scenario variables, their possible values and their effect on the course of the task, instead of each scenario variant.
 
 {% hint style="success" %}
-`CUR-SD-0030` A Vendor **MUST** provide for each simulation module a guide for the Simulation trainer that describes the performance criteria of each simulation task.
+`CUR-SMD-0030` A Vendor **MUST** provide for each simulation module a guide for the Simulation trainer that describes the performance criteria of each simulation task.
 
-`CUR-SD-0040` A Vendor **SHOULD** describe in the guide for the Simulation trainer the information needed to prepare, guide and debrief each simulation task.
+`CUR-SMD-0040` A Vendor **SHOULD** describe in the guide for the Simulation trainer the information needed to prepare, guide and debrief each simulation task.
 {% endhint %}
 
 {% hint style="warning" icon="star" %}
@@ -61,7 +61,7 @@ A simulation module consists of simulation tasks: whole-task practice, part-task
 The complexity level describes the care situation of a simulation task, based on the complexity factors. It is independent of the Learner: a complex task can be difficult for a beginner and easy for an expert. The scaffolding level describes the support within a simulation task (see [Scaffolding](simulation-module-design.md#scaffolding)). Neither the complexity level nor the scaffolding level is a level of supervision of an EPA, and performing a simulation task at any complexity level or scaffolding level is not an entrustment decision. A whole-task practice can be more complex than the EPA it prepares for.
 
 {% hint style="success" %}
-`CUR-SD-0050` A Vendor **MUST** record the time a Learner takes to complete each whole-task practice and each part-task practice that has a time standard, in a desktop or XR simulation module.
+`CUR-SMD-0050` A Vendor **MUST** record the time a Learner takes to complete each whole-task practice and each part-task practice that has a time standard, in a desktop or XR simulation module.
 {% endhint %}
 
 ### Scaffolding
@@ -76,9 +76,9 @@ The scaffolding level describes the support the Learner receives within a simula
 The scale runs parallel to, but is not equal to, the levels of supervision of an EPA. It describes the support to the Learner, not who is present, and performing a simulation task at any scaffolding level is not an entrustment decision. The support is reduced as the Learner progresses. The Educator determines the scaffolding level at which Learners perform each simulation task. How cues are presented is addressed in User experience (see [Tutorials and cues](../user-experience-ux/tutorials-and-cues.md)).
 
 {% hint style="success" %}
-`CUR-SD-0060` A Vendor **SHOULD** enable the Simulation trainer to set the scaffolding level of a simulation task per Learner.
+`CUR-SMD-0060` A Vendor **SHOULD** enable the Simulation trainer to set the scaffolding level of a simulation task per Learner.
 
-`CUR-SD-0070` A Vendor **SHOULD** provide cues in line with the scaffolding level of the simulation task.
+`CUR-SMD-0070` A Vendor **SHOULD** provide cues in line with the scaffolding level of the simulation task.
 {% endhint %}
 
 ### Scenario
@@ -86,11 +86,11 @@ The scale runs parallel to, but is not equal to, the levels of supervision of an
 A scenario places a whole-task practice in a professionally relevant situation. To select and use a simulation module, an Educator needs to know who participates and in which roles, what the case is about, which elements can be adjusted and by whom, and how the Learner can interact with the patient, other roles and objects.
 
 {% hint style="success" %}
-`CUR-SD-0080` A Vendor **SHOULD** make the course of a scenario depend on the actions and decisions of the Learner.
+`CUR-SMD-0080` A Vendor **SHOULD** make the course of a scenario depend on the actions and decisions of the Learner.
 
-`CUR-SD-0090` A Vendor **SHOULD** offer multiple scenarios for the same performance objective that vary in patient characteristics or context.
+`CUR-SMD-0090` A Vendor **SHOULD** offer multiple scenarios for the same performance objective that vary in patient characteristics or context.
 
-`CUR-SD-0100` A Vendor **SHOULD** enable the Simulation trainer to assign the roles in a simulation module performed by multiple Learners, including observing roles.
+`CUR-SMD-0100` A Vendor **SHOULD** enable the Simulation trainer to assign the roles in a simulation module performed by multiple Learners, including observing roles.
 {% endhint %}
 
 ### Progression and flexible routes
@@ -98,9 +98,9 @@ A scenario places a whole-task practice in a professionally relevant situation. 
 The Educator determines the sequence of simulation-based learning activities. A simulation module supports flexible learning paths by allowing the Educator and the Simulation trainer to determine access, sequence and the level of support, rather than having these decisions dicated by the simulation module.
 
 {% hint style="success" %}
-`CUR-SD-0110` A Vendor **SHOULD NOT** restrict access to a simulation task based on the completion of other simulation tasks, unless the Educator sets this restriction in the simulation module.
+`CUR-SMD-0110` A Vendor **SHOULD NOT** restrict access to a simulation task based on the completion of other simulation tasks, unless the Educator sets this restriction in the simulation module.
 
-`CUR-SD-0120` A Vendor **SHOULD** enable the Learner to choose the next simulation task, unless the Educator restricts this choice in the simulation module.
+`CUR-SMD-0120` A Vendor **SHOULD** enable the Learner to choose the next simulation task, unless the Educator restricts this choice in the simulation module.
 {% endhint %}
 
 ### Connection with the workplace
@@ -108,7 +108,7 @@ The Educator determines the sequence of simulation-based learning activities. A 
 To connect a simulation-based learning activity to the workplace, Educators, Workplace instructors and Supervisors need to know how the simulation differs from the workplace.
 
 {% hint style="success" %}
-`CUR-SD-0130` A Vendor **SHOULD** describe for each whole-task practice the aspects in which the simulation differs from the workplace, such as equipment, team composition, time pressure or the responses of the patient.
+`CUR-SMD-0130` A Vendor **SHOULD** describe for each whole-task practice the aspects in which the simulation differs from the workplace, such as equipment, team composition, time pressure or the responses of the patient.
 {% endhint %}
 
 ### Prebriefing and debriefing
@@ -116,9 +116,9 @@ To connect a simulation-based learning activity to the workplace, Educators, Wor
 Prebriefing and debriefing refer to the educational preparation before and the reflective conversation after a simulation task. They are not the same as the introduction message and the closing message within the simulation. These messages can contain part of the prebriefing or debriefing, but do not replace it, except in a simulation task without a Simulation trainer. In that case, such as in SimZone 0, the Learner reflects through self-debriefing. An orientation to the simulation environment is addressed in User experience ([Tutorials](../user-experience-ux/tutorials-and-cues.md#tutorials)).
 
 {% hint style="success" %}
-`CUR-SD-0140` A Vendor **MUST** provide the Learner with the performance objectives and performance criteria of each whole-task practice and each part-task practice before the Learner starts it, within the simulation or in preparatory material.
+`CUR-SMD-0140` A Vendor **MUST** provide the Learner with the performance objectives and performance criteria of each whole-task practice and each part-task practice before the Learner starts it, within the simulation or in preparatory material.
 
-`CUR-SD-0150` A Vendor **SHOULD** provide reflection prompts for the Learner after completion of a simulation module intended for SimZone 0.
+`CUR-SMD-0150` A Vendor **SHOULD** provide reflection prompts for the Learner after completion of a simulation module intended for SimZone 0.
 {% endhint %}
 
 ### Feedback
@@ -126,9 +126,9 @@ Prebriefing and debriefing refer to the educational preparation before and the r
 Feedback is information given to the Learner about their performance in relation to the performance criteria, aimed at improving learning. A Learner receives feedback from the simulation module and from the Simulation trainer; both relate to the same performance criteria. Corrective feedback addresses the correct performance of procedures and is given as soon as possible. Cognitive feedback addresses the approach, reasoning and choices of the Learner and is given after the simulation task. How cues are presented is addressed in User experience ([Tutorials and cues](../user-experience-ux/tutorials-and-cues.md)).
 
 {% hint style="success" %}
-`CUR-SD-0160` A Vendor **MUST** provide the Learner with feedback related to the performance criteria of each whole-task practice and each part-task practice in a simulation module intended for SimZone 0.
+`CUR-SMD-0160` A Vendor **MUST** provide the Learner with feedback related to the performance criteria of each whole-task practice and each part-task practice in a simulation module intended for SimZone 0.
 
-`CUR-SD-0170` A Vendor **SHOULD** enable the Simulation trainer to record feedback on a simulation task as part of the learning record.
+`CUR-SMD-0170` A Vendor **SHOULD** enable the Simulation trainer to record feedback on a simulation task as part of the learning record.
 {% endhint %}
 
 ### Cognitive load
@@ -136,13 +136,13 @@ Feedback is information given to the Learner about their performance in relation
 Cognitive load in a simulation task is managed through its complexity level, its scaffolding level, and the information the Learner receives before and during the task. Beyond the task itself, Learners may need to orient in the simulation environment, operate equipment or devices, and filter stimuli; these are sources of extraneous cognitive load that do not contribute to the performance objective. Immersive environments such as XR place additional demands on working memory: Learners must simultaneously orient in 3D space, manage input devices and filter continuous visual and auditory stimuli. When cognitive load exceeds working memory capacity, learning degrades, regardless of how compelling the experience feels.
 
 {% hint style="success" %}
-`CUR-SD-0180` A Vendor **SHOULD** leave out details that do not serve the performance objective, unless they are part of the simulation task by design.
+`CUR-SMD-0180` A Vendor **SHOULD** leave out details that do not serve the performance objective, unless they are part of the simulation task by design.
 
-`CUR-SD-0190` A Vendor **SHOULD** present information that belongs together close together, in place and in time.
+`CUR-SMD-0190` A Vendor **SHOULD** present information that belongs together close together, in place and in time.
 
-`CUR-SD-0200` A Vendor **SHOULD** use signalling to direct the attention of the Learner to task-relevant elements, in line with the scaffolding level of the simulation task.
+`CUR-SMD-0200` A Vendor **SHOULD** use signalling to direct the attention of the Learner to task-relevant elements, in line with the scaffolding level of the simulation task.
 
-`CUR-SD-0210` A Vendor **SHOULD** divide complex simulation tasks into segments.
+`CUR-SMD-0210` A Vendor **SHOULD** divide complex simulation tasks into segments.
 {% endhint %}
 
 ### Version and quality
@@ -150,7 +150,7 @@ Cognitive load in a simulation task is managed through its complexity level, its
 Simulation modules change over time, for example when professional guidelines are updated or when the way of scoring is adjusted. A new version can affect the alignment with the curriculum and the comparability of learning results over time.
 
 {% hint style="success" %}
-`CUR-SD-0220` A Vendor **MUST** inform the Educator of each new version of a simulation module and of the changes in its content.
+`CUR-SMD-0220` A Vendor **MUST** inform the Educator of each new version of a simulation module and of the changes in its content.
 {% endhint %}
 
 {% hint style="warning" icon="star" %}
