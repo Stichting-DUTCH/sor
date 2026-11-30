@@ -33,6 +33,7 @@
 * [Procurement lifecycle](appendices/procurement-lifecycle.md)
 * [Guiding principles](appendices/guiding-principles.md)
 * [Glossary](appendices/glossary.md)
+* [Requirements](appendices/requirements.md)
 * [DUTCH Foundation](appendices/dutch-foundation.md)
 
 ## Community

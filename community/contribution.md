@@ -45,6 +45,7 @@ This section describes the contribution guidelines for this SoR.
   * **Number in steps of ten:** labels are numbered 0010, 0020, 0030 and so on. A requirement added later between two existing requirements takes a free number in the gap, such as `ECO-TCC-0015`; at the end of the page it takes the next step of ten.
   * **Never reuse a label:** a label stays with its requirement when the requirement moves. The label of a removed requirement is not used again. The order of the labels therefore does not have to follow the order of the page.
   * **Label syntax:** in the GitBook editor, type the label as inline code at the start of the requirement, followed by a space. In Markdown this is `` `ECO-TCC-0010` A Vendor **MUST** offer ... ``. A bullet that holds a requirement gets the label after the bullet marker. A bullet list that only completes the requirement above it, without a key word of its own, gets no label.
+  * **Requirements appendix:** the [Requirements](../appendices/requirements.md) appendix is generated from these labels after every change on `main`. Change a requirement on its own page, not in the appendix.
 
 This is a normal text.
 
