@@ -7,7 +7,8 @@ Every page linked from `SUMMARY.md` is scanned, in `SUMMARY.md` order.
 A requirement is a line inside a `{% hint style="success" %}` box
 that starts with a label such as `` `CUR-AS-0030` ``.
 The appendix lists the requirements per chapter and page,
-each label linked to the section that holds its box.
+each label linked to the section that holds its box,
+after a table of contents of those chapters and pages.
 
 Usage:
     python scripts/requirements_appendix.py             # write appendices/requirements.md
@@ -444,14 +445,29 @@ def render_page(page: Page) -> str:
     return f"### {page.title}\n\n| Label | Requirement |\n| --- | --- |\n{rows}"
 
 
+def with_requirements(chapters: Iterable[Chapter]) -> list[Chapter]:
+    """Return the chapters that have requirements, each with only its pages that have requirements."""
+    return [
+        Chapter(chapter.title, pages)
+        for chapter in chapters
+        if (pages := tuple(page for page in chapter.pages if page.requirements))
+    ]
+
+
+def render_toc(chapters: Sequence[Chapter]) -> str:
+    """Render a nested list linking to each chapter and page section, with the number of requirements per page."""
+    return "".join(
+        f"* [{chapter.title}](#{slug(chapter.title)})\n"
+        + "".join(f"  * [{page.title}](#{slug(page.title)}) ({len(page.requirements)})\n" for page in chapter.pages)
+        for chapter in chapters
+    )
+
+
 def render(chapters: Sequence[Chapter]) -> str:
     """Render the appendix; chapters and pages without requirements are left out."""
-    sections = [
-        f"## {chapter.title}\n\n" + "\n".join(render_page(page) for page in chapter.pages if page.requirements)
-        for chapter in chapters
-        if any(page.requirements for page in chapter.pages)
-    ]
-    return "\n".join([FRONTMATTER, INTRO, *sections])
+    shown = with_requirements(chapters)
+    sections = [f"## {chapter.title}\n\n" + "\n".join(render_page(page) for page in chapter.pages) for chapter in shown]
+    return "\n".join([FRONTMATTER, INTRO, render_toc(shown), *sections])
 
 
 # Command line
