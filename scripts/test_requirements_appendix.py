@@ -289,6 +289,19 @@ def test_render_lists_chapters_and_pages_with_requirements(sor: Path) -> None:
     assert "| [`OPS-TF-0010`](../requirements/ops/training-facilities.md) | " in content
 
 
+def test_render_starts_with_toc_of_chapters_and_pages(sor: Path) -> None:
+    content = render(read_chapters(sor))
+    toc = (
+        "* [Curriculum](#curriculum)\n"
+        "  * [Assessment](#assessment) (2)\n"
+        "  * [Alignment](#alignment) (1)\n"
+        "* [Learning operations](#learning-operations)\n"
+        "  * [Training facilities](#training-facilities) (6)\n"
+    )
+    assert "{% endhint %}\n\n" + toc + "\n## Curriculum\n" in content
+    assert "[Introduction]" not in content
+
+
 # Checks
 
 

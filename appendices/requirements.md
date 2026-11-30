@@ -31,6 +31,26 @@ This page is generated from the requirement pages after every change on `main`.
 Do not edit it here: change the requirement on its own page instead.
 {% endhint %}
 
+* [Curriculum](#curriculum)
+  * [Curriculum alignment](#curriculum-alignment) (12)
+  * [Simulation module design](#simulation-module-design) (22)
+  * [Learning analytics](#learning-analytics) (10)
+  * [Assessment](#assessment) (9)
+* [Learning operations](#learning-operations)
+  * [Implementation](#implementation) (32)
+  * [Qualified employees](#qualified-employees) (7)
+  * [Training facilities](#training-facilities) (22)
+  * [Support services](#support-services) (5)
+* [User experience (UX)](#user-experience-ux)
+  * [Tutorials and cues](#tutorials-and-cues) (3)
+  * [Locomotion](#locomotion) (13)
+  * [Accessibility](#accessibility) (31)
+* [Digital ecosystem](#digital-ecosystem)
+  * [Thin Common Cartridge](#thin-common-cartridge) (4)
+  * [Learning Tools Interoperability (LTI)](#learning-tools-interoperability-lti) (11)
+  * [Experience API (xAPI)](#experience-api-xapi) (8)
+  * [XR device handover](#xr-device-handover) (1)
+
 ## Curriculum
 
 ### Curriculum alignment
