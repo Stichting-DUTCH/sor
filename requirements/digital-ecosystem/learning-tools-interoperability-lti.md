@@ -49,7 +49,7 @@ LTI supports the following use cases:
 
 ### Initial setup between Educator and Vendor
 
-LTI requires an initial setup between Educator and Vendor. In the diagram this process is shown as _Configure LTI registration_.&#x20;
+LTI requires an initial setup between Educator and Vendor. In the diagram this process is shown as _Configure LTI registration_.
 
 In this process all relevant authentication credentials (e.g. clientId, registration and deployment identifiers) are exchanged. The Technical support officer from an Educator registers all required credentials via the LTI admin UI of the LMS from the Educator and the Simulation module Controller from the Vendor.
 
@@ -115,11 +115,11 @@ The diagram intentionally does not include any services involved in calculating 
 In order to send the Learning results to the LMS, the Vendor needs to receive details about the line items as part of the launch request. LTI prescribes the [Assignment and Grade service claim](https://www.imsglobal.org/spec/lti-ags/v2p0/#assignment-and-grade-service-claim) for this purpose.
 
 {% hint style="success" %}
-`ECO-LTI-0090` A Vendor **SHOULD** offer simulation modules certified as Tool for LTI Assignment & Grade services 2.0.
+`ECO-LTI-0080` A Vendor **SHOULD** offer simulation modules certified as Tool for LTI Assignment & Grade services 2.0.
+
+`ECO-LTI-0090` An Educator **SHOULD** ensure its LMS includes the Assignment and Grade service claim in the launch request.
 
 `ECO-LTI-0100` A Vendor **SHOULD** implement a caching mechanism to send learning results at a later moment when the XR simulation module is run in offline mode.
-
-`ECO-LTI-0080` An Educator **SHOULD** ensure its LMS includes the Assignment and Grade service claim in the launch request.
 {% endhint %}
 
 Not all Vendors will be able to implement LTI AGS. In order to support the use case of viewing learning results, each Vendor also offers a Report UI to Learners. In this Report UI, the Learning results from the simulation-based learning experience are shared.
