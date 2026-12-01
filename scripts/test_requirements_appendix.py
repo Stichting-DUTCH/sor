@@ -291,6 +291,24 @@ def test_render_lists_chapters_and_pages_with_requirements(sor: Path) -> None:
     assert "| [`OPS-TF-0010`](../requirements/ops/training-facilities.md) | " in content
 
 
+def test_render_sorts_labels_in_each_table(tmp_path: Path) -> None:
+    unsorted = """\
+# Assessment
+
+{% hint style="success" %}
+`CUR-AS-0030` A Vendor **MUST** do the third thing.
+
+`CUR-AS-0010` A Vendor **MUST** do the first thing.
+
+`CUR-AS-0020` A Vendor **MUST** do the second thing.
+{% endhint %}
+"""
+    root = write_sor(tmp_path, {"curriculum/assessment.md": unsorted})
+    content = render(read_chapters(root))
+    rows = [line for line in content.splitlines() if line.startswith("| [`CUR-AS-")]
+    assert [row.split("`")[1] for row in rows] == ["CUR-AS-0010", "CUR-AS-0020", "CUR-AS-0030"]
+
+
 def test_render_starts_with_toc_of_chapters_and_pages(sor: Path) -> None:
     content = render(read_chapters(sor))
     toc = (

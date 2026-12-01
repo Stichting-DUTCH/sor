@@ -7,6 +7,7 @@ Every page linked from `SUMMARY.md` is scanned, in `SUMMARY.md` order.
 A requirement is a line inside a `{% hint style="success" %}` box
 that starts with a label such as `` `CUR-AS-0030` ``.
 The appendix lists the requirements per chapter and page,
+one table per page sorted by label,
 each label linked to the section that holds its box,
 after a table of contents of those chapters and pages.
 
@@ -470,10 +471,15 @@ def annotation(problem: Problem) -> str:
 
 
 def render_page(page: Page) -> str:
+    """Render the table of a page's requirements, sorted by label.
+
+    The sort is numeric per prefix, so it does not depend on zero padding.
+    `page.requirements` keeps document order for the checks.
+    """
     target = posixpath.relpath(page.path, posixpath.dirname(OUTPUT))
     rows = "".join(
         f"| [`{requirement.label}`]({target}{f'#{requirement.anchor}' if requirement.anchor else ''}) | {requirement.text} |\n"
-        for requirement in page.requirements
+        for requirement in sorted(page.requirements, key=lambda requirement: (requirement.prefix, requirement.number))
     )
     return f"### {page.title}\n\n| Label | Requirement |\n| --- | --- |\n{rows}"
 
