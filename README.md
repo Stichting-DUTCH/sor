@@ -61,10 +61,11 @@ The following sections are appendices:
 
 The following sections show information for the community contributing to the SoR:
 
-* [**Contribution**](community/contribution.md) describes the guidelines for contributing and the processes of change and release management.
+* [**Contribution guidelines**](community/contribution.md) describes the guidelines for contributing to the SoR.
 * [**Contributors**](community/contributors.md) acknowledges the individuals and organisations who have contributed to the development, review, and maintenance of this SoR.
-* [**Work in progress**](community/work-in-progress.md) lists the major design challenges we are facing in creating the Statement of Requirement.
+* [**Change and release management**](community/change-and-release-management.md) describes the processes for requesting and processing change requests and for preparing, reviewing, and publishing new releases of the SoR.
 * [**Release notes**](community/release-notes.md) provides an overview of the release history of the SoR, highlighting the changes, updates, and improvements introduced in each version.
+* [**Work in progress**](community/work-in-progress.md) lists the major design challenges we are facing in creating the Statement of Requirement.
 
 Finally, this SoR has a license and code of conduct.
 

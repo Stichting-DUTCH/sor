@@ -38,10 +38,11 @@
 
 ## Community
 
-* [Contribution](community/contribution.md)
+* [Contribution guidelines](community/contribution.md)
 * [Contributors](community/contributors.md)
-* [Work in progress](community/work-in-progress.md)
+* [Change and release management](community/change-and-release-management.md)
 * [Release notes](community/release-notes.md)
+* [Work in progress](community/work-in-progress.md)
 
 ***
 
