@@ -25,7 +25,7 @@ layout:
 
 We are continuously updating the SoR based on insights gathered from interactions with and reviews of Educators and Vendors engaging in the DUTCH programme.
 
-This page shows the major design challenges we are facing in creating the Statement of Requirement:
+This page shows the major design challenges we are facing in creating the SoR:
 
 1. [Competency semantics](work-in-progress.md#challenge-1-competency-semantics)
 2. [Learning analytics anatomy and xAPI profiles](work-in-progress.md#challenge-2-learning-analytics-anatomy-and-xapi-profiles)

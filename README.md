@@ -23,7 +23,7 @@ layout:
 
 # Introduction
 
-This documentation describes the Statement of Requirements (SoR) for integrating simulation-based learning into the curriculum, the learning operations, and simulation modules into the application landscape of Educators.
+This documentation describes the Set of Requirements (SoR) for integrating simulation-based learning into the curriculum, the learning operations, and simulation modules into the application landscape of Educators.
 
 ### About DUTCH
 
@@ -65,7 +65,7 @@ The following sections show information for the community contributing to the So
 * [**Contributors**](community/contributors.md) acknowledges the individuals and organisations who have contributed to the development, review, and maintenance of this SoR.
 * [**Change and release management**](community/change-and-release-management.md) describes the processes for requesting and processing change requests and for preparing, reviewing, and publishing new releases of the SoR.
 * [**Release notes**](community/release-notes.md) provides an overview of the release history of the SoR, highlighting the changes, updates, and improvements introduced in each version.
-* [**Work in progress**](community/work-in-progress.md) lists the major design challenges we are facing in creating the Statement of Requirement.
+* [**Work in progress**](community/work-in-progress.md) lists the major design challenges we are facing in creating the SoR.
 
 Finally, this SoR has a license and code of conduct.
 

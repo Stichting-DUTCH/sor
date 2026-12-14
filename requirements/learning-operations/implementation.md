@@ -28,7 +28,7 @@ Implementing new simulation modules requires an Educator to take a structured ap
 {% hint style="warning" icon="star" %}
 **EXAMPLE: SIMREADY**
 
-SIMREADY is a practical readiness tool that translates the broad requirements of the Statement of Requirements into a local implementation assessment.&#x20;
+SIMREADY is a practical readiness tool that translates the broad requirements of the SoR into a local implementation assessment.
 
 Rather than prescribing one implementation model or fixed thresholds, SIMREADY helps healthcare organisations determine whether the required conditions are in place for their specific use case. It assesses areas such as implementation ownership, available capacity and protected time, qualified roles, support, technical integration, continuity and, where applicable, immersive simulation safety.
 
